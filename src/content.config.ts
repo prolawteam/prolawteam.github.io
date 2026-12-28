@@ -7,11 +7,10 @@ const blog = defineCollection({
     title: z.string().min(1).max(100),
     date: z.coerce.date(),
     description: z.string().max(180).optional(),
-    author: z.string().min(1).default('张然'),
+    author: z.string().min(1).default('张然律师团队'),
     group: z.enum(['contract-commercial', 'labor-employment', 'compliance-governance', 'non-litigation-due-diligence', 'family-matrimonial']),
     categories: z.array(z.string().min(1)).min(1).max(2),
     tags: z.array(z.string().min(1)).max(8).default([]),
-    originalUrl: z.string().url().optional(),
     draft: z.boolean().default(false),
   }),
 });

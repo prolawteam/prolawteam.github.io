@@ -8,7 +8,7 @@ import { sortPosts } from '../../utils/posts';
 import { ARTICLE_GROUPS, SITE } from '../../data/site';
 
 const posts = sortPosts(await getCollection('blog', ({ data }) => data.draft !== true));
-const description = '按合同商事、劳动用工、合规治理、非诉尽调与婚姻家事五个专业组记录法律实务观察；归档文章按真实作者署名。';
+const description = '按合同商事、劳动用工、合规治理、非诉尽调与婚姻家事五个专业组分享法律实务观察与研究成果。';
 ---
 
 <BaseLayout title={`实务文章｜张然律师`} description={description} theme="c" ogType="website">
@@ -19,7 +19,7 @@ const description = '按合同商事、劳动用工、合规治理、非诉尽�
         <p class="section-heading__eyebrow">FIELD NOTES</p>
         <h1>实务文章</h1>
         <p class="blog-page__lead">
-          记录法律实务观察与研究方法。本栏目部分文章归档自张凡的「合法请求」旧站，卡片与正文均保留真实作者署名，原文版权归原作者。
+          记录法律实务观察与研究方法，围绕合同商事、劳动用工、合规治理、非诉尽调与婚姻家事五个专业方向持续分享。
         </p>
       </header>
 

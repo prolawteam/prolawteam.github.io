@@ -2,11 +2,10 @@
 title: "爱尔兰调查 Shein 数据出境：GDPR 第五章下的合规压力与平台治理拐点"
 date: 2026-05-15
 description: "爱尔兰对 Shein 数据出境调查的背后，解析 GDPR 第五章下欧美与中欧数据传输机制的合规压力与平台治理拐点。"
-author: "张凡"
+author: "张然律师团队"
 group: "compliance-governance"
 categories: ["数据合规与法律科技"]
 tags: ["数据出境", "GDPR", "国际监管"]
-originalUrl: "https://blog.prolaw.top/ireland-dpc-shein-china-data-transfer-gdpr/"
 draft: false
 ---
 <img src="/images/posts/shein-logo-323512d750.png" decoding="async" alt="SHEIN 标识" />

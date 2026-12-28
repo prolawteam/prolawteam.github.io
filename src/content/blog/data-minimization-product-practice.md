@@ -2,11 +2,10 @@
 title: "从法务视角看“最小必要”：产品经理到底该怎么落地？"
 date: 2026-05-15
 description: "「最小必要」不能只写在隐私政策里：站在法务与产品经理协作视角，给出 App 权限申请与信息采集的实操落地方法。"
-author: "张凡"
+author: "张然律师团队"
 group: "compliance-governance"
 categories: ["数据合规与法律科技"]
 tags: ["个人信息保护", "产品合规"]
-originalUrl: "https://blog.prolaw.top/minimum-necessary-for-product-managers/"
 draft: false
 ---
 “最小必要”是个人信息保护中最常被引用、也最容易被误解的原则。它不是一句“少收点数据”的口号，而是一套产品设计约束：目的要具体，字段要匹配，权限要分级，默认值要克制，留存要有限，用户拒绝后仍应能使用非必要功能。对产品经理来说，最小必要不是法务在评审会上找麻烦，而是把需求从“想要更多数据”改写为“只要实现目的所必需的数据”。

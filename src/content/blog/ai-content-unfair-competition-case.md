@@ -2,11 +2,10 @@
 title: "数字泔水治理的司法里程碑：全国首例AI代写“种草笔记”不正当竞争案评析"
 date: 2026-06-11
 description: "评析全国首例 AI 代写种草笔记不正当竞争案，看法院如何为低质批量 AI 生成内容划界，以及平台与使用者的合规注意义务。"
-author: "张凡"
+author: "张然律师团队"
 group: "compliance-governance"
 categories: ["数据合规与法律科技"]
 tags: ["AI治理", "不正当竞争"]
-originalUrl: "https://blog.prolaw.top/ai-zcpj-unfair-competition-case/"
 draft: false
 ---
 **摘要：**2026年5月，杭州中级人民法院就全国首例 AI 代写“种草笔记”不正当竞争案作出二审判决。该案的核心不在于否定生成式人工智能技术本身，而在于划清技术应用者的注意义务边界：当 AI 工具被定向包装、宣传并商业化用于生成虚构消费体验时，所谓“技术中立”不能成为免责理由。

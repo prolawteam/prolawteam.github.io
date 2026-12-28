@@ -2,11 +2,10 @@
 title: "个人信息保护合规审计，到底审什么？"
 date: 2026-05-15
 description: "个保合规审计不是走形式：拆解审计对象、数据资产台账与制度执行三大层面，说明企业真正该审什么、怎么留痕。"
-author: "张凡"
+author: "张然律师团队"
 group: "compliance-governance"
 categories: ["数据合规与法律科技"]
 tags: ["个人信息保护", "合规审计"]
-originalUrl: "https://blog.prolaw.top/personal-information-compliance-audit-what-to-check/"
 draft: false
 ---
 很多企业听到“个人信息保护合规审计”，第一反应是准备制度、隐私政策、授权书和一摞流程文件。文件当然要看，但真正的审计不应停留在纸面。个人信息保护法第五十四条要求个人信息处理者定期对处理个人信息遵守法律、行政法规的情况进行合规审计。换句话说，审计不是问“有没有制度”，而是问“制度有没有落到数据、系统、权限和日志里”。

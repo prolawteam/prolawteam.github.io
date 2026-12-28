@@ -5,7 +5,7 @@ import BaseLayout from '../../layouts/BaseLayout.astro';
 import Header from '../../components/Header.astro';
 import ContactFooter from '../../components/ContactFooter.astro';
 import { getArticleGroup, SITE } from '../../data/site';
-import { displayAuthor, formatDate, getPostDescription, isLegacyArchive, sortPosts, toDateInputValue } from '../../utils/posts';
+import { displayAuthor, formatDate, getPostDescription, sortPosts, toDateInputValue } from '../../utils/posts';
 
 export async function getStaticPaths() {
   const posts = sortPosts(await getCollection('blog', ({ data }) => data.draft !== true));
@@ -28,7 +28,6 @@ interface Props {
 const { entry, prev, next } = Astro.props;
 const { Content } = await render(entry);
 const authorName = displayAuthor(entry.data.author);
-const legacy = isLegacyArchive(entry);
 const group = getArticleGroup(entry.data.group);
 const lede = getPostDescription(entry);
 const seoDescription = (entry.data.description && lede ? lede : lede || SITE.homeDescription).slice(0, 140);
@@ -41,10 +40,9 @@ const jsonLd = {
   mainEntityOfPage: canonical,
   inLanguage: 'zh-CN',
   author: {
-    '@type': 'Person',
+    '@type': 'Organization',
     name: authorName,
   },
-  ...(entry.data.originalUrl ? { isBasedOn: entry.data.originalUrl } : {}),
 };
 ---
 
@@ -71,12 +69,6 @@ const jsonLd = {
           <time datetime={toDateInputValue(entry.data.date)}>{formatDate(entry.data.date)}</time>
           <span class="article__meta-dot" aria-hidden="true">·</span>
           <span>作者：{authorName}</span>
-          {legacy && (
-            <>
-              <span class="article__meta-dot" aria-hidden="true">·</span>
-              <span class="article__archive-tag">旧站归档</span>
-            </>
-          )}
         </div>
       </header>
 
@@ -85,15 +77,6 @@ const jsonLd = {
       </div>
 
       <footer class="article__footer">
-        <p class="article__author-line">
-          {entry.data.originalUrl ? (
-            <>
-              本文作者：{authorName}。原文归档自「合法请求」站点，<a href={entry.data.originalUrl} target="_blank" rel="nofollow noopener noreferrer">原文链接</a>
-            </>
-          ) : (
-            <>本文作者：{authorName}。</>
-          )}
-        </p>
         <p class="article__disclaimer">{SITE.disclaimer}</p>
       </footer>
 

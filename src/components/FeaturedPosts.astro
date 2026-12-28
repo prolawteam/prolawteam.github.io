@@ -20,7 +20,6 @@ const posts = sortPosts(await getCollection('blog', ({ data }) => data.draft !==
         {posts.map((entry) => <PostCard entry={entry} layout="featured" />)}
       </div>
     )}
-    <p class="archive-note">部分文章归档自张凡的「合法请求」旧站，原文版权归原作者。</p>
   </div>
 </section>
 

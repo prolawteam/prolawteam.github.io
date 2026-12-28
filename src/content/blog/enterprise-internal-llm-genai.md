@@ -2,11 +2,10 @@
 title: "企业内部使用大模型，算不算提供生成式 AI 服务？"
 date: 2026-05-15
 description: "员工在公司内部使用大模型办公，是否落入生成式 AI 服务的监管范畴？厘清内部部署与对外服务的界定标准及数据保密风险。"
-author: "张凡"
+author: "张然律师团队"
 group: "compliance-governance"
 categories: ["数据合规与法律科技"]
 tags: ["AI治理", "企业合规"]
-originalUrl: "https://blog.prolaw.top/internal-llm-use-generative-ai-service/"
 draft: false
 ---
 企业开始接入大模型后，法务和合规团队最常被问到的问题是：我们只是内部员工用，算不算提供生成式 AI 服务？要不要备案？要不要安全评估？这个问题不能简单回答“算”或“不算”，关键要看服务对象、开放范围、业务角色和输出影响。

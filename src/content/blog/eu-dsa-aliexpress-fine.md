@@ -2,11 +2,10 @@
 title: "欧盟委员会对AliExpress处以5.5亿欧元罚款：违反《数字服务法》"
 date: 2026-07-21
 description: "欧盟对速卖通开出 5.5 亿欧元罚单背后，解析《数字服务法》下超大型平台在产品风险治理与合规体系上的硬性义务。"
-author: "张凡"
+author: "张然律师团队"
 group: "compliance-governance"
 categories: ["数据合规与法律科技"]
 tags: ["国际监管", "平台合规"]
-originalUrl: "https://blog.prolaw.top/ec-fines-aliexpress-550-million-dsa/"
 draft: false
 ---
 2026年7月21日，欧盟委员会宣布对阿里巴巴旗下跨境电商平台AliExpress（全球速卖通）处以**5.5亿欧元**罚款，理由是该公司未能履行《数字服务法》（Digital Services Act，DSA）规定的义务，未能勤勉评估并有效降低其平台上非法、不安全及假冒产品流通的系统性风险。委员会同时责令AliExpress提交整改行动计划。

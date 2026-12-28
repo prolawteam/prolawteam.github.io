@@ -3,11 +3,7 @@ import type { CollectionEntry } from 'astro:content';
 export type BlogEntry = CollectionEntry<'blog'>;
 
 export function displayAuthor(author: string): string {
-  return author === 'Fan' ? '张凡' : author;
-}
-
-export function isLegacyArchive(entry: BlogEntry): boolean {
-  return displayAuthor(entry.data.author) === '张凡';
+  return author || '张然律师团队';
 }
 
 export function toDateInputValue(date: Date): string {

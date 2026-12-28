@@ -29,24 +29,5 @@ const title = SITE.homeTitle;
     <AboutTimeline />
   </main>
   <ContactFooter />
-  {theme === 'c' && (
-    <script is:inline>
-      (() => {
-        if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
-        const items = document.querySelectorAll('.section-heading, .practice__grid > li, .featured-posts .post-card, .skill-card, .timeline__item, .about__intro');
-        document.body.classList.add('luxury-motion-ready');
-        const observer = new IntersectionObserver((entries) => {
-          entries.forEach((entry) => {
-            if (!entry.isIntersecting) return;
-            entry.target.classList.add('is-revealed');
-            observer.unobserve(entry.target);
-          });
-        }, { rootMargin: '0px 0px -8% 0px', threshold: 0.08 });
-        items.forEach((item, index) => {
-          item.style.setProperty('--reveal-order', String(index % 4));
-          observer.observe(item);
-        });
-      })();
-    </script>
-  )}
+  
 </BaseLayout>

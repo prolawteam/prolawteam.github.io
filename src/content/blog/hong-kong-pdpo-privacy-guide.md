@@ -2,11 +2,10 @@
 title: "香港网站、App、小程序隐私政策与用户协议怎么写：PDPO 法律依据、地区对比与案例清单"
 date: 2026-05-22
 description: "面向香港业务场景，系统拆解 PDPO 下隐私政策与用户协议的必备条款、常见踩坑点及与内地个保法的核心差异。"
-author: "张凡"
+author: "张然律师团队"
 group: "compliance-governance"
 categories: ["数据合规与法律科技"]
 tags: ["香港PDPO", "个人信息保护", "跨境合规"]
-originalUrl: "https://blog.prolaw.top/hong-kong-privacy-policy-user-agreement-pdpo-app-miniprogram/"
 draft: false
 ---
 **说明：**本文按 2026 年 5 月 22 日可检索的公开规则和监管资料写作，面向在香港地区运营网站、App、小程序、SaaS、会员系统、电商平台、内容社区和线上预约服务的产品、法务、合规和技术团队。文章讨论的是合规写作和产品落地方法，不构成针对个案的法律意见。

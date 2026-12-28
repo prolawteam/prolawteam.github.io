@@ -929,33 +929,14 @@ body.theme-c .site-footer__bottom {
   body.theme-c .hero__luxury-ornament { animation: luxury-portrait 1400ms 100ms both var(--ease-standard); }
 }
 
-body.theme-c.luxury-motion-ready .section-heading,
-body.theme-c.luxury-motion-ready .practice__grid > li,
-body.theme-c.luxury-motion-ready .featured-posts .post-card,
-body.theme-c.luxury-motion-ready .skill-card,
-body.theme-c.luxury-motion-ready .timeline__item,
-body.theme-c.luxury-motion-ready .about__intro {
-  opacity: 0;
-  transform: translateY(20px);
-  transition: opacity 760ms var(--ease-standard), transform 760ms var(--ease-standard);
-  transition-delay: calc(var(--reveal-order, 0) * 70ms);
-}
-
-body.theme-c.luxury-motion-ready .is-revealed {
-  opacity: 1;
-  transform: translateY(0);
-}
-
-body.theme-c.luxury-motion-ready .featured-posts .post-card.is-revealed:hover,
-body.theme-c.luxury-motion-ready .skill-card.is-revealed:hover {
-  transform: translateY(-5px);
-}
 
 @media (prefers-reduced-motion: reduce) {
+  body.theme-c .hero__content > *,
   body.theme-c .hero__visual,
   body.theme-c .hero__luxury-ornament {
-    opacity: 1;
-    transform: none;
+    animation: none !important;
+    opacity: 1 !important;
+    transform: none !important;
   }
 }
 

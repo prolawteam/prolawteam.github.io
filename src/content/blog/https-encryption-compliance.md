@@ -2,11 +2,10 @@
 title: "HTTP、HTTPS、证书与数据传输加密：从技术原理到中国、香港、欧盟合规要求"
 date: 2026-05-15
 description: "从加密握手原理到国内、香港、欧盟的合规要求，通俗讲清 HTTPS、证书与数据传输加密在合规审查中的真正作用。"
-author: "张凡"
+author: "张然律师团队"
 group: "compliance-governance"
 categories: ["数据合规与法律科技"]
 tags: ["网络安全", "数据出境", "技术合规"]
-originalUrl: "https://blog.prolaw.top/http-https-certificate-data-transmission-encryption-compliance/"
 draft: false
 ---
 <img src="/images/posts/photo-1563986768609-322da13575f3-GKwi-7d32403152.jpg" decoding="async" alt="HTTPS 与网络安全" />

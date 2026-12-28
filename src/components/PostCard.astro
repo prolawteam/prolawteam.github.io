@@ -1,6 +1,6 @@
 ---
 import type { BlogEntry } from '../utils/posts';
-import { displayAuthor, formatDate, getPostDescription, isLegacyArchive, toDateInputValue } from '../utils/posts';
+import { displayAuthor, formatDate, getPostDescription, toDateInputValue } from '../utils/posts';
 import { getArticleGroup } from '../data/site';
 
 interface Props {
@@ -11,7 +11,6 @@ interface Props {
 const { entry, layout = 'featured' } = Astro.props;
 const { title, categories, author } = entry.data;
 const authorName = displayAuthor(author);
-const legacy = isLegacyArchive(entry);
 const description = getPostDescription(entry);
 const href = `/blog/${entry.id}/`;
 const group = getArticleGroup(entry.data.group);
@@ -30,7 +29,6 @@ const group = getArticleGroup(entry.data.group);
     {description && <p class="post-card__description">{description}</p>}
     <footer class="post-card__footer">
       <span class="post-card__byline">作者：<span class="post-card__author">{authorName}</span></span>
-      {legacy && <span class="post-card__archive-badge">旧站归档</span>}
     </footer>
   </div>
   <span class="post-card__arrow" aria-hidden="true">

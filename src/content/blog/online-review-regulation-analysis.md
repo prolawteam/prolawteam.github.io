@@ -2,11 +2,10 @@
 title: "当“测评”不再只是种草：一份《网络测评活动规范》的深层解读"
 date: 2026-07-06
 description: "种草测评不再只是商业推广：《网络测评活动规范》下，测评博主、MCN 机构与品牌方各自面临哪些责任重构。"
-author: "张凡"
+author: "张然律师团队"
 group: "compliance-governance"
 categories: ["数据合规与法律科技"]
 tags: ["网络监管", "新规解读"]
-originalUrl: "https://blog.prolaw.top/%e5%bd%93%e6%b5%8b%e8%af%84%e4%b8%8d%e5%86%8d%e5%8f%aa%e6%98%af%e7%a7%8d%e8%8d%89%ef%bc%9a%e4%b8%80%e4%bb%bd%e3%80%8a%e7%bd%91%e7%bb%9c%e6%b5%8b%e8%af%84%e6%b4%bb%e5%8a%a8%e8%a7%84/"
 draft: false
 ---
 <div class="post-content">

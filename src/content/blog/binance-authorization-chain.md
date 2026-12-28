@@ -2,11 +2,10 @@
 title: "币安 63 亿美元失窃：被穿透的不是私钥，而是授权链"
 date: 2026-11-18
 description: "从币安重大安全事件切入，拆解授权链与签名权限如何在私钥未泄露的情况下被穿透，给个人与企业的账户安全防线敲响警钟。"
-author: "张凡"
+author: "张然律师团队"
 group: "compliance-governance"
 categories: ["数据合规与法律科技"]
 tags: ["网络安全", "加密资产", "授权链风控"]
-originalUrl: "https://blog.prolaw.top/%e5%b8%81%e5%ae%89-63-%e4%ba%bf%e7%be%8e%e5%85%83%e5%a4%b1%e7%aa%83%ef%bc%9a%e8%a2%ab%e7%a9%bf%e9%80%8f%e7%9a%84%e4%b8%8d%e6%98%af%e7%a7%81%e9%92%a5%ef%bc%8c%e8%80%8c%e6%98%af%e6%8e%88%e6%9d%83/"
 draft: false
 ---
 **信息来源：**币安官方披露、FBI/DOJ 通报、ReversingLabs 与 Halborn 独立技术分析　**文章类型：**合规与网络安全分析　**事实截至：**2026 年 11 月 18 日

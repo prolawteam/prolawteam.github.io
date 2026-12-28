@@ -2,11 +2,10 @@
 title: "数据出境进入“清单时代”"
 date: 2026-05-26
 description: "数据出境监管迈向清单化管理：梳理自由贸易试验区负面清单制度的操作逻辑，帮企业判断自身出境业务能否适用豁免。"
-author: "张凡"
+author: "张然律师团队"
 group: "compliance-governance"
 categories: ["数据合规与法律科技"]
 tags: ["数据出境", "负面清单"]
-originalUrl: "https://blog.prolaw.top/data-export-negative-list-era/"
 draft: false
 ---
 <figure class="wp-block-image size-large">

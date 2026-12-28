@@ -2,11 +2,10 @@
 title: "限制人身自由的绝对法律保留 vs. 个人境外投资的相对保留——以《国务院关于对外投资的规定》（国务院令第837号）为切入"
 date: 2026-07-06
 description: "从限制人身自由的绝对法律保留谈到个人境外投资的法律边界，结合国务院令第 837 号探讨出境投资监管的权力边界。"
-author: "张凡"
+author: "张然律师团队"
 group: "compliance-governance"
 categories: ["数据合规与法律科技"]
 tags: ["法律保留", "对外投资", "制度观察"]
-originalUrl: "https://blog.prolaw.top/legal-reservation-foreign-exchange-overseas-investment/"
 draft: false
 ---
 # 限制人身自由的绝对法律保留 vs. 个人境外投资的相对保留

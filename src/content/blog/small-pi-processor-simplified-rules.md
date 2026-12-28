@@ -2,11 +2,10 @@
 title: "10万人门槛下的合规减负：《小型个人信息处理者个人信息保护简化措施规定》的现实意义与落地清单"
 date: 2026-07-28
 description: "面对 10 万人处理门槛新规，梳理小型个人信息处理者可以简化的合规义务与不能踩的红线，附可直接对照落地的减负清单。"
-author: "张凡"
+author: "张然律师团队"
 group: "compliance-governance"
 categories: ["数据合规与法律科技"]
 tags: ["个人信息保护", "中小企业合规", "新规解读"]
-originalUrl: "https://blog.prolaw.top/small-personal-information-processors-simplified-protection-measures-2026/"
 draft: false
 ---
 **政策来源：**中国网信网　**文章类型：**转载整理与深度解读　**内容分类：**政策发布　**原始发布时间：**2026年7月28日 13:51

@@ -2,11 +2,10 @@
 title: "一家公司要做数据合规，第一张表应该是什么？"
 date: 2026-05-15
 description: "数据合规千头万绪从何下手？第一张表应当先把家底摸清——本文讲清数据资产盘点表的字段设计与持续更新机制。"
-author: "张凡"
+author: "张然律师团队"
 group: "compliance-governance"
 categories: ["数据合规与法律科技"]
 tags: ["数据合规", "落地方法"]
-originalUrl: "https://blog.prolaw.top/first-table-for-data-compliance/"
 draft: false
 ---
 企业启动数据合规项目时，最常见的误区是先写制度。制度写得越快，落地时越容易发现一个尴尬事实：公司到底有哪些数据、在哪些系统、被谁使用、通过哪些接口流转，没人能完整说清。合规不是从模板开始，而是从盘点开始。第一张表，通常应当是“数据资产台账”，并尽快延伸成处理活动、接口和权限三张配套台账。
