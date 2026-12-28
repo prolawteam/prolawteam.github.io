@@ -1,0 +1,249 @@
+---
+import { getCollection } from 'astro:content';
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import Header from '../../components/Header.astro';
+import PostCard from '../../components/PostCard.astro';
+import ContactFooter from '../../components/ContactFooter.astro';
+import { sortPosts } from '../../utils/posts';
+import { ARTICLE_GROUPS, SITE } from '../../data/site';
+
+const posts = sortPosts(await getCollection('blog', ({ data }) => data.draft !== true));
+const description = '按合同商事、劳动用工、合规治理、非诉尽调与婚姻家事五个专业组记录法律实务观察；归档文章按真实作者署名。';
+---
+
+<BaseLayout title={`实务文章｜张然律师`} description={description} theme="c" ogType="website">
+  <Header homeHref={SITE.homeHref} />
+  <main id="main" class="blog-page">
+    <div class="container">
+      <header class="blog-page__header">
+        <p class="section-heading__eyebrow">FIELD NOTES</p>
+        <h1>实务文章</h1>
+        <p class="blog-page__lead">
+          记录法律实务观察与研究方法。本栏目部分文章归档自张凡的「合法请求」旧站，卡片与正文均保留真实作者署名，原文版权归原作者。
+        </p>
+      </header>
+
+      {posts.length === 0 ? (
+        <p class="blog-empty">文章整理中，欢迎稍后再来。</p>
+      ) : (
+        <section aria-labelledby="post-list-title">
+          <h2 id="post-list-title" class="visually-hidden">文章列表</h2>
+          <div class="post-filters" data-post-filters role="group" aria-label="按专业分组筛选">
+            <div class="post-filters__options">
+              <div class="post-filters__option">
+                <input type="radio" name="post-group" id="group-all" value="" data-label="全部" checked />
+                <label for="group-all">全部</label>
+              </div>
+              {ARTICLE_GROUPS.map((group) => (
+                <div class="post-filters__option">
+                  <input type="radio" name="post-group" id={`group-${group.id}`} value={group.id} data-label={group.name} />
+                  <label for={`group-${group.id}`}>{group.name}</label>
+                </div>
+              ))}
+            </div>
+            <p class="post-filter-status" data-filter-status aria-live="polite">共 {posts.length} 篇</p>
+          </div>
+          <div class="blog-list__grid" data-post-list>
+            {posts.map((entry) => <PostCard entry={entry} layout="archive" />)}
+          </div>
+          <p class="blog-empty blog-empty--filter" data-empty-filter hidden>该分组内容正在整理，暂无公开文章。</p>
+        </section>
+      )}
+    </div>
+  </main>
+  <ContactFooter />
+
+  <script>
+    const filterBox = document.querySelector<HTMLElement>('[data-post-filters]');
+    const cards = Array.from(document.querySelectorAll<HTMLElement>('[data-post-list] .post-card'));
+    const status = document.querySelector<HTMLElement>('[data-filter-status]');
+    const emptyState = document.querySelector<HTMLElement>('[data-empty-filter]');
+
+    if (filterBox && cards.length > 0) {
+      document.documentElement.classList.add('js');
+      const radios = Array.from(filterBox.querySelectorAll<HTMLInputElement>('input[type="radio"]'));
+
+      const applyFilter = (groupId: string, groupName: string, writeUrl: boolean) => {
+        let visible = 0;
+        cards.forEach((card) => {
+          const match = !groupId || card.dataset.group === groupId;
+          card.hidden = !match;
+          if (match) visible += 1;
+        });
+        if (status) {
+          status.textContent = groupId ? `「${groupName}」共 ${visible} 篇` : `共 ${visible} 篇`;
+        }
+        if (emptyState) {
+          emptyState.hidden = visible !== 0;
+          emptyState.textContent = `「${groupName}」内容正在整理，暂无公开文章。`;
+        }
+        if (writeUrl && typeof URLSearchParams !== 'undefined' && window.history?.replaceState) {
+          const url = new URL(window.location.href);
+          if (groupId) url.searchParams.set('group', groupId);
+          else url.searchParams.delete('group');
+          url.searchParams.delete('tag');
+          url.searchParams.delete('category');
+          window.history.replaceState({}, '', url);
+        }
+      };
+
+      if (typeof URLSearchParams !== 'undefined') {
+        const params = new URLSearchParams(window.location.search);
+        const initialGroup = params.get('group') || '';
+        const matchedRadio = radios.find((radio) => radio.value === initialGroup);
+        if (matchedRadio && initialGroup) {
+          matchedRadio.checked = true;
+          applyFilter(matchedRadio.value, matchedRadio.dataset.label || '', false);
+        }
+      }
+
+      radios.forEach((radio) => {
+        radio.addEventListener('change', () => {
+          if (radio.checked) applyFilter(radio.value, radio.dataset.label || '', true);
+        });
+      });
+    }
+  </script>
+</BaseLayout>
+
+<style>
+  .blog-page {
+    padding: 64px 0 96px;
+  }
+
+  .blog-page__header {
+    max-width: 760px;
+    margin-bottom: 32px;
+  }
+
+  .blog-page__header h1 {
+    margin: 0;
+    font-family: var(--font-display);
+    font-size: 44px;
+    font-weight: 600;
+    line-height: 1.25;
+    letter-spacing: .03em;
+  }
+
+  .blog-page__lead {
+    margin: 18px 0 0;
+    font-size: 16px;
+    line-height: 1.85;
+    color: var(--ink-muted);
+  }
+
+  .post-filters {
+    display: none;
+  }
+
+  :global(html.js) .post-filters {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 12px 20px;
+    margin: 0 0 28px;
+    padding: 0 0 18px;
+    border-bottom: 1px solid var(--border);
+  }
+
+  .post-filters__options {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+  }
+
+  .post-filters__option {
+    position: relative;
+  }
+
+  .post-filters__option input {
+    position: absolute;
+    opacity: 0;
+    width: 1px;
+    height: 1px;
+  }
+
+  .post-filters__option label {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 36px;
+    padding: 8px 16px;
+    font-size: 14px;
+    line-height: 1.2;
+    color: var(--ink-muted);
+    background: transparent;
+    border: 1px solid var(--border);
+    border-radius: 999px;
+    cursor: pointer;
+    transition: background-color var(--duration-fast) var(--ease-standard),
+      border-color var(--duration-fast) var(--ease-standard),
+      color var(--duration-fast) var(--ease-standard);
+  }
+
+  .post-filters__option label:hover {
+    border-color: var(--accent);
+    color: var(--accent);
+  }
+
+  .post-filters__option input:checked + label {
+    background: var(--accent);
+    border-color: var(--accent);
+    color: var(--on-accent);
+  }
+
+  .post-filters__option input:focus-visible + label {
+    outline: 3px solid var(--focus);
+    outline-offset: 3px;
+  }
+
+  .post-filter-status {
+    margin: 0;
+    font-size: 13px;
+    color: var(--ink-muted);
+    white-space: nowrap;
+  }
+
+  .blog-list__grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 24px;
+    align-items: stretch;
+  }
+
+  .blog-empty {
+    padding: 40px 0;
+    font-size: 16px;
+    color: var(--ink-muted);
+  }
+
+  .blog-empty--filter {
+    padding: 24px 0;
+  }
+
+  @media (min-width: 640px) and (max-width: 1023px) {
+    .blog-list__grid {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+  }
+
+  @media (max-width: 639px) {
+    .blog-page {
+      padding: 40px 0 64px;
+    }
+    .blog-page__header h1 {
+      font-size: 32px;
+    }
+    .blog-list__grid {
+      grid-template-columns: minmax(0, 1fr);
+      gap: 16px;
+    }
+    .post-filters__option label {
+      min-height: 34px;
+      padding: 8px 14px;
+      font-size: 13px;
+      white-space: nowrap;
+    }
+  }
+</style>

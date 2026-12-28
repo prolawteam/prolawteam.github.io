@@ -1,0 +1,52 @@
+---
+import BaseLayout from './BaseLayout.astro';
+import Header from '../components/Header.astro';
+import Hero from '../components/Hero.astro';
+import TrustBar from '../components/TrustBar.astro';
+import PracticeAreas from '../components/PracticeAreas.astro';
+import FeaturedPosts from '../components/FeaturedPosts.astro';
+import SkillsShowcase from '../components/SkillsShowcase.astro';
+import AboutTimeline from '../components/AboutTimeline.astro';
+import ContactFooter from '../components/ContactFooter.astro';
+import { SITE } from '../data/site';
+
+interface Props {
+  theme: 'c';
+}
+
+const { theme } = Astro.props;
+const title = SITE.homeTitle;
+---
+
+<BaseLayout title={title} description={SITE.homeDescription} theme={theme} noindex={false} ogType="website">
+  <Header homeHref="/" />
+  <main id="main">
+    <Hero theme={theme} />
+    <TrustBar />
+    <PracticeAreas />
+    <FeaturedPosts />
+    <SkillsShowcase />
+    <AboutTimeline />
+  </main>
+  <ContactFooter />
+  {theme === 'c' && (
+    <script is:inline>
+      (() => {
+        if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+        const items = document.querySelectorAll('.section-heading, .practice__grid > li, .featured-posts .post-card, .skill-card, .timeline__item, .about__intro');
+        document.body.classList.add('luxury-motion-ready');
+        const observer = new IntersectionObserver((entries) => {
+          entries.forEach((entry) => {
+            if (!entry.isIntersecting) return;
+            entry.target.classList.add('is-revealed');
+            observer.unobserve(entry.target);
+          });
+        }, { rootMargin: '0px 0px -8% 0px', threshold: 0.08 });
+        items.forEach((item, index) => {
+          item.style.setProperty('--reveal-order', String(index % 4));
+          observer.observe(item);
+        });
+      })();
+    </script>
+  )}
+</BaseLayout>

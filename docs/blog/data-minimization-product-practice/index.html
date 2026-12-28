@@ -1,0 +1,104 @@
+<!DOCTYPE html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="color-scheme" content="light"><title>从法务视角看“最小必要”：产品经理到底该怎么落地？｜张然律师</title><meta name="description" content="「最小必要」不能只写在隐私政策里：站在法务与产品经理协作视角，给出 App 权限申请与信息采集的实操落地方法。"><meta name="robots" content="index,follow"><link rel="canonical" href="https://prolaw.top/blog/data-minimization-product-practice/"><link rel="icon" type="image/svg+xml" href="/favicon.svg"><meta property="og:title" content="从法务视角看“最小必要”：产品经理到底该怎么落地？｜张然律师"><meta property="og:description" content="「最小必要」不能只写在隐私政策里：站在法务与产品经理协作视角，给出 App 权限申请与信息采集的实操落地方法。"><meta property="og:url" content="https://prolaw.top/blog/data-minimization-product-practice/"><meta property="og:locale" content="zh_CN"><meta property="og:type" content="article"><meta name="twitter:card" content="summary"><meta name="twitter:title" content="从法务视角看“最小必要”：产品经理到底该怎么落地？｜张然律师"><meta name="twitter:description" content="「最小必要」不能只写在隐私政策里：站在法务与产品经理协作视角，给出 App 权限申请与信息采集的实操落地方法。"><meta property="article:published_time" content="2026-05-15"><meta property="article:author" content="张凡"><script type="application/ld+json">{"@context":"https://schema.org","@type":"BlogPosting","headline":"从法务视角看“最小必要”：产品经理到底该怎么落地？","datePublished":"2026-05-15","mainEntityOfPage":"https://prolaw.top/blog/data-minimization-product-practice/","inLanguage":"zh-CN","author":{"@type":"Person","name":"张凡"},"isBasedOn":"https://blog.prolaw.top/minimum-necessary-for-product-managers/"}</script><link rel="stylesheet" href="/_astro/BaseLayout.BQHz93IV.css"><link rel="stylesheet" href="/_astro/posts.BbtONvub.css"><style>.article-page[data-astro-cid-zg7dkzxc]{padding:64px 0 88px}.article__header[data-astro-cid-zg7dkzxc]{max-width:840px;margin:0 auto 40px}.article__categories[data-astro-cid-zg7dkzxc]{flex-wrap:wrap;gap:8px;display:flex}.article__category[data-astro-cid-zg7dkzxc]{background:var(--accent-soft);color:var(--accent);border-radius:2px;align-items:center;padding:4px 10px;font-size:12px;line-height:1.5;display:inline-flex}.article__category--group[data-astro-cid-zg7dkzxc]{color:var(--on-accent);background:var(--accent)}a[data-astro-cid-zg7dkzxc].article__category--group:hover{color:var(--on-accent);background:var(--accent-hover)}.article__header[data-astro-cid-zg7dkzxc] h1[data-astro-cid-zg7dkzxc]{font-family:var(--font-display);letter-spacing:.02em;margin:24px 0 20px;font-size:44px;font-weight:600;line-height:1.28}.article__lede[data-astro-cid-zg7dkzxc]{color:var(--ink-muted);margin:0 0 22px;font-size:16px;line-height:1.85}.article__meta[data-astro-cid-zg7dkzxc]{border-bottom:1px solid var(--border);color:var(--ink-muted);flex-wrap:wrap;align-items:center;gap:10px;margin-bottom:32px;padding-bottom:24px;font-size:14px;line-height:1.7;display:flex}.article__meta-dot[data-astro-cid-zg7dkzxc]{color:var(--border)}.article__archive-tag[data-astro-cid-zg7dkzxc]{background:var(--status-bg);color:var(--status-ink);border-radius:2px;padding:2px 8px;font-size:12px}.article__footer[data-astro-cid-zg7dkzxc]{max-width:var(--content-measure);border-top:1px solid var(--border);margin:48px auto 0;padding-top:24px}.article__author-line[data-astro-cid-zg7dkzxc]{color:var(--ink);margin:0 0 14px;font-size:14px;line-height:1.8}.article__author-line[data-astro-cid-zg7dkzxc] a[data-astro-cid-zg7dkzxc]{color:var(--accent);text-underline-offset:4px;text-decoration:underline 1px}.article__author-line[data-astro-cid-zg7dkzxc] a[data-astro-cid-zg7dkzxc]:hover{color:var(--accent-hover);text-decoration-thickness:2px}.article__disclaimer[data-astro-cid-zg7dkzxc]{color:var(--ink-muted);margin:0;font-size:12px;line-height:1.8}.article-nav[data-astro-cid-zg7dkzxc]{max-width:var(--content-measure);margin:40px auto 0}.article-nav__grid[data-astro-cid-zg7dkzxc]{grid-template-columns:repeat(2,minmax(0,1fr));gap:20px;display:grid}.article-nav__item[data-astro-cid-zg7dkzxc]{border:1px solid var(--border);border-radius:var(--radius-md);background:var(--surface);min-height:100px;transition:border-color var(--duration-fast) var(--ease-standard);flex-direction:column;padding:20px 22px;display:flex}.article-nav__item[data-astro-cid-zg7dkzxc]:hover{border-color:var(--accent)}.article-nav__item--next[data-astro-cid-zg7dkzxc]{text-align:right}.article-nav__label[data-astro-cid-zg7dkzxc]{color:var(--ink-muted);margin-bottom:8px;font-size:12px}.article-nav__title[data-astro-cid-zg7dkzxc]{font-family:var(--font-display);font-size:16px;font-weight:600;line-height:1.6}.article-nav__back[data-astro-cid-zg7dkzxc]{text-align:center;margin-top:24px}@media (width<=639px){.article-page[data-astro-cid-zg7dkzxc]{padding:40px 0 56px}.article__header[data-astro-cid-zg7dkzxc] h1[data-astro-cid-zg7dkzxc]{letter-spacing:.02em;font-size:32px;font-weight:600;line-height:1.35}.article__meta[data-astro-cid-zg7dkzxc]{font-size:13px}.article-nav__grid[data-astro-cid-zg7dkzxc]{grid-template-columns:minmax(0,1fr)}.article-nav__item--next[data-astro-cid-zg7dkzxc]{text-align:left}}
+</style></head><body class="theme-c"><a class="skip-link" href="#main">跳至正文</a><header class="site-header" data-astro-cid-nen7h5rs><div class="container site-header__inner" data-astro-cid-nen7h5rs><a class="brand" href="/" aria-label="张然律师团队首页" data-astro-cid-nen7h5rs><span class="brand__seal" aria-hidden="true" data-astro-cid-nen7h5rs><svg class="brand-mark" viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><path d="M24 3.75L41.5 13.875V34.125L24 44.25L6.5 34.125V13.875L24 3.75Z" stroke="currentColor" stroke-width="1.15" opacity=".72"></path><path d="M24 7.25L38.375 15.5625V32.4375L24 40.75L9.625 32.4375V15.5625L24 7.25Z" stroke="currentColor" stroke-width=".65" opacity=".28"></path><path d="M24 11.25V36.25M17.25 37.25H30.75M13.75 16.5H34.25" stroke="currentColor" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round"></path><path d="M24 10.25L21.75 13.25H26.25L24 10.25Z" fill="currentColor"></path><circle cx="24" cy="16.5" r="1.4" fill="currentColor"></circle><path d="M14 17.25L9.25 28.25M14 17.25L18.75 28.25M8 28.25H20C19.4 31.65 17.15 33.75 14 33.75C10.85 33.75 8.6 31.65 8 28.25Z" stroke="currentColor" stroke-width="1.05" stroke-linecap="round" stroke-linejoin="round"></path><path d="M34 17.25L29.25 28.25M34 17.25L38.75 28.25M28 28.25H40C39.4 31.65 37.15 33.75 34 33.75C30.85 33.75 28.6 31.65 28 28.25Z" stroke="currentColor" stroke-width="1.05" stroke-linecap="round" stroke-linejoin="round"></path></svg></span><span class="brand__name" data-astro-cid-nen7h5rs>张然律师团队</span><span class="brand__latin" aria-hidden="true" data-astro-cid-nen7h5rs>ZHANG RAN LAW TEAM</span></a><nav class="site-nav" aria-label="主导航" data-astro-cid-nen7h5rs><a class="site-nav__link" href="/#practice" data-astro-cid-nen7h5rs>业务领域</a><a class="site-nav__link" href="/#articles" data-astro-cid-nen7h5rs>实务文章</a><a class="site-nav__link" href="/#tools" data-astro-cid-nen7h5rs>法律工具</a><a class="site-nav__link" href="/#about" data-astro-cid-nen7h5rs>关于</a><a class="button button--small button--outline" href="/#contact" data-astro-cid-nen7h5rs>联系</a></nav><details class="site-menu" data-astro-cid-nen7h5rs><summary class="site-menu__summary" data-astro-cid-nen7h5rs><span class="visually-hidden" data-astro-cid-nen7h5rs>打开导航</span><span class="site-menu__bars" aria-hidden="true" data-astro-cid-nen7h5rs><i data-astro-cid-nen7h5rs></i><i data-astro-cid-nen7h5rs></i><i data-astro-cid-nen7h5rs></i></span></summary><nav class="site-menu__panel" aria-label="移动端导航" data-astro-cid-nen7h5rs><a class="site-menu__link" href="/#practice" data-astro-cid-nen7h5rs>业务领域</a><a class="site-menu__link" href="/#articles" data-astro-cid-nen7h5rs>实务文章</a><a class="site-menu__link" href="/#tools" data-astro-cid-nen7h5rs>法律工具</a><a class="site-menu__link" href="/#about" data-astro-cid-nen7h5rs>关于</a><a class="site-menu__link site-menu__link--contact" href="/#contact" data-astro-cid-nen7h5rs>联系</a></nav></details></div></header><script type="module">document.querySelectorAll(`.site-menu`).forEach(e=>{e.querySelectorAll(`a`).forEach(t=>{t.addEventListener(`click`,()=>e.removeAttribute(`open`))}),document.addEventListener(`keydown`,t=>{t.key===`Escape`&&e.removeAttribute(`open`)})});</script><main id="main" class="article-page" data-astro-cid-zg7dkzxc><article class="article" data-astro-cid-zg7dkzxc><header class="article__header" data-astro-cid-zg7dkzxc><div class="article__categories" data-astro-cid-zg7dkzxc><a class="article__category article__category--group" href="/blog/?group=compliance-governance" data-astro-cid-zg7dkzxc>合规治理组</a><span class="article__category" data-astro-cid-zg7dkzxc>数据合规与法律科技</span></div><h1 data-astro-cid-zg7dkzxc>从法务视角看“最小必要”：产品经理到底该怎么落地？</h1><p class="article__lede" data-astro-cid-zg7dkzxc>「最小必要」不能只写在隐私政策里：站在法务与产品经理协作视角，给出 App 权限申请与信息采集的实操落地方法。</p><div class="article__meta" data-astro-cid-zg7dkzxc><time datetime="2026-05-15" data-astro-cid-zg7dkzxc>2026.05.15</time><span class="article__meta-dot" aria-hidden="true" data-astro-cid-zg7dkzxc>·</span><span data-astro-cid-zg7dkzxc>作者：张凡</span><span class="article__meta-dot" aria-hidden="true" data-astro-cid-zg7dkzxc>·</span><span class="article__archive-tag" data-astro-cid-zg7dkzxc>旧站归档</span></div></header><div class="prose" data-astro-cid-zg7dkzxc><p>“最小必要”是个人信息保护中最常被引用、也最容易被误解的原则。它不是一句“少收点数据”的口号，而是一套产品设计约束：目的要具体，字段要匹配，权限要分级，默认值要克制，留存要有限，用户拒绝后仍应能使用非必要功能。对产品经理来说，最小必要不是法务在评审会上找麻烦，而是把需求从“想要更多数据”改写为“只要实现目的所必需的数据”。</p>
+<img src="/images/posts/minimum-necessary-KBEx-b8fe15dbe0.png" decoding="async" alt="最小必要产品落地检查" />
+<h2 id="先问目的这个功能到底要完成什么">先问目的：这个功能到底要完成什么</h2>
+<p>最小必要的起点是目的限定。如果目的说不清，字段就无法判断是否必要。比如“提升用户体验”通常太宽，不能直接支撑采集通讯录、精确定位或身份证号。产品需求应把目的写成可验证的功能目标：用于账号登录、用于订单配送、用于发票开具、用于风险验证、用于售后联系。目的越具体，字段边界越清楚。</p>
+<p>法务评审时可以要求产品回答三个问题：没有这个字段，功能能否运行？能否用低敏字段替代？能否在用户触发具体场景时再收集？如果答案是“以后可能用得上”，通常不是必要。</p>
+<h2 id="字段从能收改成必须收">字段：从“能收”改成“必须收”</h2>
+<p>字段评审应从用户路径出发，而不是从数据库表出发。注册阶段是否必须要生日、性别、地址？浏览内容是否必须登录？开具发票是否只在申请发票时收集抬头和税号？客服处理是否需要展示完整身份证号？这些问题都应在原型阶段解决。</p>
+<img src="/images/posts/photo-1552664730-d307ca884978-7569d3706f.jpg" decoding="async" alt="产品需求评审中的最小必要判断" />
+<table>
+<thead>
+<tr>
+<th>产品动作</th>
+<th>常见过度设计</th>
+<th>最小必要做法</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>注册登录</td>
+<td>一次性收集生日、性别、地址</td>
+<td>只收账号所需信息，其他后置</td>
+</tr>
+<tr>
+<td>地址服务</td>
+<td>默认申请精确定位</td>
+<td>先让用户手填或选择城市，必要时再定位</td>
+</tr>
+<tr>
+<td>客服查询</td>
+<td>展示完整手机号和证件号</td>
+<td>脱敏展示，必要时二次授权查看</td>
+</tr>
+<tr>
+<td>营销推荐</td>
+<td>默认开启全部画像标签</td>
+<td>明确告知，可关闭个性化推荐</td>
+</tr>
+<tr>
+<td>风控验证</td>
+<td>长期保存全部验证材料</td>
+<td>分级留存，到期删除或匿名化</td>
+</tr>
+</tbody>
+</table>
+<p>字段还要区分“必填”和“选填”。选填不能通过暗色按钮、默认勾选、功能阻断等方式变相强制。对敏感个人信息，更要有特定目的和充分必要性，并在交互上单独提示。</p>
+<h2 id="权限后台也要最小必要">权限：后台也要最小必要</h2>
+<p>很多产品只关注前台采集，却忽视后台权限。用户给了平台信息，并不意味着公司所有员工都能看。产品经理在设计后台时，要把字段级权限、操作权限和数据范围一并考虑。客服可能只需要查看订单状态，不需要查看完整身份证号；运营可能只需要看统计结果，不需要导出明细；研发排障可以通过工单临时授权，而不是长期拥有数据库直连。</p>
+<p>后台页面还应默认脱敏。需要查看完整信息的场景，应有理由、审批、二次确认和日志。批量导出更应独立控制，不能因为“页面能看”就自然允许“全部下载”。</p>
+<h2 id="弹窗和同意不要把所有事塞进一个勾选框">弹窗和同意：不要把所有事塞进一个勾选框</h2>
+<p>最小必要也体现在告知同意。把所有处理目的写进一份隐私政策，再让用户一次性同意，并不能解决所有问题。对于非必要个人信息、敏感个人信息、向第三方提供、公开、出境等高风险处理，往往需要更清晰的告知和更细粒度的选择。</p>
+<p>产品设计上，应避免“不同意就不能用任何功能”的粗暴方案。更好的做法是按场景触发：用户使用定位找附近门店时，再请求位置权限；用户申请发票时，再收集税号；用户开启个性化推荐时，再说明画像和推荐逻辑。拒绝非必要授权后，基础功能仍应可用。</p>
+<h2 id="埋点最容易被忽略的个人信息采集">埋点：最容易被忽略的个人信息采集</h2>
+<p>埋点常被当作技术细节，但设备标识、IP、浏览记录、点击路径、搜索词、停留时间，都可能构成个人信息或用于画像。产品经理提出“全量埋点”时，应同时说明分析目的、字段范围、保存期限、是否用于个性化推荐、是否传给第三方分析工具。</p>
+<img src="/images/posts/photo-1543286386-713bdd548da4-d0d70b5ae8.jpg" decoding="async" alt="数据指标与字段必要性评估" />
+<p>埋点治理可以采用白名单：只有被登记的事件和字段才能上线；新增字段必须说明目的；禁止在埋点中上传手机号、身份证号、聊天内容等明文敏感信息；调试日志和生产日志分离；第三方SDK 接入前完成合规评估。</p>
+<h2 id="默认设置默认值就是价值判断">默认设置：默认值就是价值判断</h2>
+<p>默认勾选、默认公开、默认开启推荐、默认保存历史记录，都会影响个人权益。最小必要要求产品在默认设置上保持克制。尤其是儿童、员工、患者、金融用户等更敏感场景，默认公开和默认共享的风险更高。</p>
+<p>产品经理可以把默认设置纳入评审清单：默认是否采集？默认是否展示？默认是否共享？默认保存多久？用户能否一键关闭？关闭后是否真的停止处理？这些问题比隐私政策里的抽象承诺更重要。</p>
+<h2 id="留存期限不是数据库便宜就一直存">留存期限：不是数据库便宜就一直存</h2>
+<p>最小必要不只限制采集，也限制保存。数据达到目的后，应删除或匿名化。产品需求中应写明留存期限和触发条件：订单信息按法律和售后需要保存；营销线索在活动结束后清理；验证码和临时文件短期删除；注销后停止处理并按规则删除或匿名化。</p>
+<p>如果产品没有设计删除入口，技术通常不会主动实现。删除机制要覆盖主库、缓存、搜索索引、对象存储、日志和备份。对第三方共享的数据，还要约定终止后的删除或返还。</p>
+<h2 id="给产品经理的一张评审清单">给产品经理的一张评审清单</h2>
+<table>
+<thead>
+<tr>
+<th>问题</th>
+<th>如果答不上来，说明什么</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>这个字段服务哪个具体功能？</td>
+<td>目的不清</td>
+</tr>
+<tr>
+<td>不收这个字段能否完成基础功能？</td>
+<td>可能非必要</td>
+</tr>
+<tr>
+<td>是否有低敏替代方案？</td>
+<td>可能过度采集</td>
+</tr>
+<tr>
+<td>用户何时被告知，如何选择？</td>
+<td>告知同意不足</td>
+</tr>
+<tr>
+<td>谁能在后台看到完整数据？</td>
+<td>权限设计不足</td>
+</tr>
+<tr>
+<td>数据保存多久，怎么删除？</td>
+<td>生命周期缺失</td>
+</tr>
+<tr>
+<td>是否传给第三方或出境？</td>
+<td>风险评估缺失</td>
+</tr>
+</tbody>
+</table>
+<h2 id="结语最小必要是产品能力不只是法律要求">结语：最小必要是产品能力，不只是法律要求</h2>
+<p>好的产品不是靠收集更多个人信息来证明聪明，而是用更少的数据完成更明确的功能。最小必要原则落地后，产品会更克制，权限会更清晰，用户信任会更稳定，安全事件的影响面也会更小。法务真正要推动的，不是让产品少做事，而是让产品在正确边界内做事。</p>
+</div><footer class="article__footer" data-astro-cid-zg7dkzxc><p class="article__author-line" data-astro-cid-zg7dkzxc>本文作者：张凡。原文归档自「合法请求」站点，<a href="https://blog.prolaw.top/minimum-necessary-for-product-managers/" target="_blank" rel="nofollow noopener noreferrer" data-astro-cid-zg7dkzxc>原文链接</a></p><p class="article__disclaimer" data-astro-cid-zg7dkzxc>本站内容系张然律师个人法律实务经验与工具方法的记录与分享，不构成针对任何具体案件的法律意见。文中涉及的既往案例与办案数据仅为客观经历陈述，不构成对任何未来案件结果的承诺。如需法律帮助，请结合具体情况咨询执业律师。</p></footer><nav class="article-nav" aria-label="文章导航" data-astro-cid-zg7dkzxc><div class="article-nav__grid" data-astro-cid-zg7dkzxc><a class="article-nav__item" href="/blog/enterprise-internal-llm-genai/" data-astro-cid-zg7dkzxc><span class="article-nav__label" data-astro-cid-zg7dkzxc>上一篇</span><span class="article-nav__title" data-astro-cid-zg7dkzxc>企业内部使用大模型，算不算提供生成式 AI 服务？</span></a><a class="article-nav__item article-nav__item--next" href="/blog/data-compliance-first-table/" data-astro-cid-zg7dkzxc><span class="article-nav__label" data-astro-cid-zg7dkzxc>下一篇</span><span class="article-nav__title" data-astro-cid-zg7dkzxc>一家公司要做数据合规，第一张表应该是什么？</span></a></div><div class="article-nav__back" data-astro-cid-zg7dkzxc><a class="text-link" href="/blog/" data-astro-cid-zg7dkzxc>返回文章列表</a></div></nav></article></main><footer class="site-footer" id="contact" data-astro-cid-ubqjqawr><div class="container" data-astro-cid-ubqjqawr><div class="site-footer__main" data-astro-cid-ubqjqawr><div class="site-footer__contact" data-astro-cid-ubqjqawr><p class="site-footer__eyebrow" data-astro-cid-ubqjqawr>CONTACT</p><h2 data-astro-cid-ubqjqawr>法律问题，从清晰沟通开始。</h2><a class="site-footer__email" href="mailto:zhangran@prolaw.top" data-astro-cid-ubqjqawr>zhangran@prolaw.top</a></div><div class="site-footer__links" data-astro-cid-ubqjqawr><a class="site-footer__github" href="https://github.com/prolawteam" target="_blank" rel="noopener noreferrer" data-astro-cid-ubqjqawr>GitHub · prolawteam<span class="visually-hidden" data-astro-cid-ubqjqawr>（外部链接）</span></a></div></div><div class="site-footer__bottom" data-astro-cid-ubqjqawr><p class="site-footer__copyright" data-astro-cid-ubqjqawr>© 张然律师团队</p><p class="site-footer__disclaimer" data-astro-cid-ubqjqawr>本站内容系张然律师个人法律实务经验与工具方法的记录与分享，不构成针对任何具体案件的法律意见。文中涉及的既往案例与办案数据仅为客观经历陈述，不构成对任何未来案件结果的承诺。如需法律帮助，请结合具体情况咨询执业律师。</p></div></div></footer></body></html>

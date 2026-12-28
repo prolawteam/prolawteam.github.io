@@ -1,0 +1,17 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+---
+
+<BaseLayout title="页面未找到｜张然律师团队" description="页面未找到" theme="c" noindex={true}>
+  <main style="min-height: 60vh; display: grid; place-items: center; padding: 80px 20px; text-align: center;">
+    <div>
+      <p style="letter-spacing: .2em; color: var(--accent); font-size: 14px;">404</p>
+      <h1 style="margin: 12px 0 16px; font-size: 32px;">这个页面暂时找不到</h1>
+      <p style="margin: 0 0 28px; color: var(--ink-muted);">您访问的链接可能已调整，欢迎从首页或实务文章列表继续浏览。</p>
+      <div style="display: flex; gap: 12px; justify-content: center; flex-wrap: wrap;">
+        <a class="button button--primary" href="/">返回首页</a>
+        <a class="button button--outline" href="/blog/">阅读实务文章</a>
+      </div>
+    </div>
+  </main>
+</BaseLayout>

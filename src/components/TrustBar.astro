@@ -1,0 +1,99 @@
+---
+const items = [
+  { value: '200余件', label: '累计办理案件' },
+  { value: '100+份', label: '年均合同审查' },
+  { value: '300+份', label: '累计起草法律文书' },
+  { value: '连续3年', label: '获评年度公益律师' },
+];
+---
+
+<section class="trustbar" aria-label="执业数据与荣誉">
+  <div class="container">
+    <div class="trustbar__grid">
+      {items.map((item) => (
+        <div class="trust-item">
+          <p class="trust-value">{item.value}</p>
+          <p class="trust-label">{item.label}</p>
+        </div>
+      ))}
+    </div>
+  </div>
+</section>
+
+<style>
+  .trustbar {
+    padding: 32px 0;
+    background: var(--surface);
+    border-top: 1px solid var(--border);
+    border-bottom: 1px solid var(--border);
+  }
+
+  .trustbar__grid {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+
+  .trust-item {
+    min-width: 0;
+    padding: 0 20px;
+    border-left: 1px solid var(--border);
+    text-align: center;
+  }
+
+  .trust-item:first-child {
+    border-left: 0;
+  }
+
+  .trust-value {
+    margin: 0 0 8px;
+    font-family: Georgia, "Songti SC", serif;
+    font-size: 42px;
+    font-weight: 600;
+    line-height: 1.1;
+    letter-spacing: -.01em;
+    color: var(--ink);
+    white-space: nowrap;
+  }
+
+  .trust-label {
+    margin: 0;
+    font-size: 13px;
+    line-height: 1.6;
+    color: var(--ink-muted);
+  }
+
+  :global(.theme-b) .trustbar {
+    background: transparent;
+  }
+
+  @media (max-width: 639px) {
+    .trustbar {
+      padding: 0;
+    }
+
+    .trustbar__grid {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .trust-item,
+    :global(.theme-b) .trust-item {
+      padding: 20px 8px;
+    }
+
+    .trust-item:nth-child(even) {
+      border-left: 1px solid var(--border);
+    }
+
+    .trust-item:nth-child(-n + 2) {
+      border-bottom: 1px solid var(--border);
+    }
+
+    .trust-value {
+      font-size: 32px;
+    }
+
+    .trust-label {
+      font-size: 12px;
+    }
+  }
+</style>

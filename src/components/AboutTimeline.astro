@@ -1,0 +1,200 @@
+---
+import { TIMELINE } from '../data/site';
+---
+
+<section class="section about" id="about" aria-labelledby="about-title">
+  <div class="container about__grid">
+    <header class="about__intro">
+      <p class="section-heading__eyebrow">ABOUT</p>
+      <h2 id="about-title">张然律师</h2>
+      <p class="about__text">
+        张然律师，北京尚公（合肥）律师事务所执业律师，主要处理合同争议、劳动用工与建设工程纠纷。
+      </p>
+      <p class="about__text">
+        曾为电力、新能源、连锁餐饮等行业多家企业提供常年法律顾问服务；擅长法律检索、背景调查与裁判文书大数据分析，参与法律尽职调查与风险评估项目。
+      </p>
+    </header>
+    <ol class="timeline">
+      {TIMELINE.map((item) => (
+        <li class="timeline__item">
+          <span class="timeline__marker" aria-hidden="true"></span>
+          <p class:list={['timeline__label', item.yearLabel && 'timeline__label--year']}>{item.label}</p>
+          <div class="timeline__content">
+            <h3>{item.title}</h3>
+            {item.detail && <p>{item.detail}</p>}
+          </div>
+        </li>
+      ))}
+    </ol>
+  </div>
+</section>
+
+<style>
+  .about__grid {
+    display: grid;
+    grid-template-columns: minmax(0, 5fr) minmax(0, 7fr);
+    gap: 64px;
+    align-items: start;
+  }
+
+  .about__text {
+    margin: 20px 0 0;
+    font-size: 16px;
+    line-height: 1.85;
+    color: var(--ink-muted);
+  }
+
+  .timeline {
+    list-style: none;
+    margin: 4px 0 0 7px;
+    padding: 0;
+    border-left: 1px solid var(--border);
+  }
+
+  .timeline__item {
+    position: relative;
+    padding: 0 0 32px 28px;
+  }
+
+  .timeline__item:last-child {
+    padding-bottom: 0;
+  }
+
+  .timeline__marker {
+    position: absolute;
+    left: -5px;
+    top: 7px;
+    width: 9px;
+    height: 9px;
+    border-radius: 50%;
+    background: var(--seal);
+  }
+
+  .timeline__label {
+    margin: 0 0 6px;
+    font-size: 13px;
+    line-height: 1.7;
+    color: var(--ink-muted);
+  }
+
+  .timeline__label--year {
+    font-family: var(--font-numeric);
+    font-size: 16px;
+    font-weight: 700;
+    color: var(--ink);
+  }
+
+  .timeline__content h3 {
+    margin: 0;
+    font-family: var(--font-display);
+    font-size: 20px;
+    font-weight: 600;
+    line-height: 1.5;
+  }
+
+  .timeline__content p {
+    margin: 8px 0 0;
+    font-size: 15px;
+    line-height: 1.85;
+    color: var(--ink-muted);
+  }
+
+  :global(.theme-b) .about__grid {
+    grid-template-columns: minmax(0, 4fr) minmax(0, 8fr);
+    gap: 80px;
+  }
+
+  :global(.theme-b) .timeline {
+    margin: 0;
+    border-left: 0;
+  }
+
+  :global(.theme-b) .timeline__item {
+    display: grid;
+    grid-template-columns: 136px minmax(0, 1fr);
+    column-gap: 32px;
+    padding: 22px 0;
+    border-top: 1px solid var(--border);
+  }
+
+  :global(.theme-b) .timeline__item:last-child {
+    padding-bottom: 22px;
+    border-bottom: 1px solid var(--border);
+  }
+
+  :global(.theme-b) .timeline__marker {
+    display: none;
+  }
+
+  :global(.theme-b) .timeline__label {
+    grid-column: 1;
+    grid-row: 1;
+    margin: 0;
+    padding-left: 0;
+    font-size: 13px;
+    line-height: 1.8;
+  }
+
+  :global(.theme-b) .timeline__label--year {
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 15px;
+    font-weight: 600;
+    color: var(--accent);
+  }
+
+  :global(.theme-b) .timeline__content {
+    grid-column: 2;
+    grid-row: 1;
+  }
+
+  :global(.theme-b) .timeline__content h3 {
+    font-size: 20px;
+    font-weight: 500;
+    line-height: 1.5;
+  }
+
+  :global(.theme-b) .timeline__content p {
+    font-size: 15px;
+    line-height: 1.85;
+  }
+
+  @media (max-width: 1023px) {
+    .about__grid,
+    :global(.theme-b) .about__grid {
+      grid-template-columns: minmax(0, 1fr);
+      gap: 40px;
+    }
+  }
+
+  @media (max-width: 639px) {
+    .about__grid,
+    :global(.theme-b) .about__grid {
+      gap: 32px;
+    }
+    .about__text {
+      font-size: 15px;
+    }
+    :global(.theme-b) .timeline__item {
+      grid-template-columns: 104px minmax(0, 1fr);
+      column-gap: 20px;
+      padding: 18px 0;
+    }
+  }
+
+  @media (max-width: 399px) {
+    :global(.theme-b) .timeline__item {
+      grid-template-columns: minmax(0, 1fr);
+    }
+    :global(.theme-b) .timeline__marker {
+      display: none;
+    }
+    :global(.theme-b) .timeline__label {
+      padding-left: 0;
+      margin-bottom: 8px;
+    }
+    :global(.theme-b) .timeline__content {
+      grid-column: 1;
+      grid-row: 2;
+    }
+  }
+</style>

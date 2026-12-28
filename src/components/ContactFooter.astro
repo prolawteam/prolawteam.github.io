@@ -1,0 +1,164 @@
+---
+import { SITE } from '../data/site';
+---
+
+<footer class="site-footer" id="contact">
+  <div class="container">
+    <div class="site-footer__main">
+      <div class="site-footer__contact">
+        <p class="site-footer__eyebrow">CONTACT</p>
+        <h2>法律问题，从清晰沟通开始。</h2>
+        <a class="site-footer__email" href={`mailto:${SITE.email}`}>{SITE.email}</a>
+      </div>
+      <div class="site-footer__links">
+        <a class="site-footer__github" href={SITE.github} target="_blank" rel="noopener noreferrer">
+          GitHub · prolawteam<span class="visually-hidden">（外部链接）</span>
+        </a>
+      </div>
+    </div>
+    <div class="site-footer__bottom">
+      <p class="site-footer__copyright">© {SITE.teamName}</p>
+      <p class="site-footer__disclaimer">{SITE.disclaimer}</p>
+    </div>
+  </div>
+</footer>
+
+<style>
+  .site-footer {
+    background: var(--footer-bg);
+    color: var(--footer-ink);
+    padding: 64px 0 32px;
+    scroll-margin-top: calc(var(--header-height) + 24px);
+  }
+
+  .site-footer__main {
+    display: grid;
+    grid-template-columns: minmax(0, 7fr) minmax(0, 5fr);
+    gap: 48px;
+    align-items: end;
+  }
+
+  .site-footer__eyebrow {
+    margin: 0 0 14px;
+    font-size: 12px;
+    letter-spacing: .14em;
+    color: var(--footer-muted);
+  }
+
+  .site-footer h2 {
+    margin: 0 0 22px;
+    font-family: var(--font-display);
+    font-size: 28px;
+    font-weight: 500;
+    line-height: 1.45;
+    color: var(--footer-ink);
+  }
+
+  .site-footer__email {
+    display: inline-flex;
+    align-items: center;
+    min-height: 44px;
+    font-family: var(--font-display);
+    font-size: 24px;
+    font-weight: 500;
+    text-decoration: underline;
+    text-decoration-thickness: 1px;
+    text-underline-offset: 6px;
+    overflow-wrap: anywhere;
+    transition: color var(--duration-fast) var(--ease-standard);
+  }
+
+  .site-footer__email:hover {
+    color: var(--footer-muted);
+  }
+
+  .site-footer__links {
+    display: flex;
+    justify-content: flex-end;
+  }
+
+  .site-footer__github {
+    display: inline-flex;
+    align-items: center;
+    min-height: 44px;
+    font-size: 14px;
+    color: var(--footer-ink);
+    text-decoration: underline;
+    text-decoration-color: transparent;
+    text-underline-offset: 5px;
+    transition: text-decoration-color var(--duration-fast) var(--ease-standard);
+  }
+
+  .site-footer__github:hover {
+    text-decoration-color: currentColor;
+  }
+
+  .site-footer__bottom {
+    margin-top: 48px;
+    padding-top: 24px;
+    border-top: 1px solid rgba(247, 242, 232, .18);
+  }
+
+  .site-footer__copyright {
+    margin: 0 0 10px;
+    font-size: 13px;
+    color: var(--footer-muted);
+  }
+
+  .site-footer__disclaimer {
+    margin: 0;
+    max-width: 960px;
+    font-size: 12px;
+    line-height: 1.8;
+    color: var(--footer-muted);
+  }
+
+  :global(.theme-b) .site-footer {
+    padding: 72px 0 32px;
+  }
+
+  :global(.theme-b) .site-footer__main {
+    gap: 64px;
+  }
+
+  :global(.theme-b) .site-footer h2 {
+    font-size: 32px;
+    font-weight: 500;
+    margin-bottom: 24px;
+  }
+
+  :global(.theme-b) .site-footer__email {
+    font-family: var(--font-body);
+    font-weight: 400;
+  }
+
+  :global(.theme-b) .site-footer__bottom {
+    margin-top: 56px;
+    border-top-color: rgba(245, 247, 247, .18);
+  }
+
+  @media (max-width: 767px) {
+    .site-footer,
+    :global(.theme-b) .site-footer {
+      padding: 48px 0 24px;
+    }
+    .site-footer__main {
+      grid-template-columns: minmax(0, 1fr);
+      gap: 0;
+    }
+    .site-footer__links {
+      justify-content: flex-start;
+      margin-top: 20px;
+    }
+    .site-footer h2,
+    :global(.theme-b) .site-footer h2 {
+      font-size: 26px;
+    }
+    :global(.theme-b) .site-footer h2 {
+      font-size: 28px;
+    }
+    .site-footer__email {
+      font-size: 20px;
+    }
+  }
+</style>

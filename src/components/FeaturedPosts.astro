@@ -1,0 +1,67 @@
+---
+import { getCollection } from 'astro:content';
+import PostCard from './PostCard.astro';
+import { sortPosts } from '../utils/posts';
+
+const posts = sortPosts(await getCollection('blog', ({ data }) => data.draft !== true)).slice(0, 3);
+---
+
+<section class="section featured-posts" id="articles" aria-labelledby="articles-title">
+  <div class="container">
+    <header class="section-heading section-heading--split">
+      <div>
+        <p class="section-heading__eyebrow">FIELD NOTES</p>
+        <h2 id="articles-title">实务文章</h2>
+      </div>
+      <a class="text-link" href="/blog/">查看全部文章</a>
+    </header>
+    {posts.length > 0 && (
+      <div class="featured-posts__grid">
+        {posts.map((entry) => <PostCard entry={entry} layout="featured" />)}
+      </div>
+    )}
+    <p class="archive-note">部分文章归档自张凡的「合法请求」旧站，原文版权归原作者。</p>
+  </div>
+</section>
+
+<style>
+  .featured-posts {
+    border-top: 1px solid var(--border);
+  }
+
+  .featured-posts__grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 24px;
+  }
+
+  .archive-note {
+    margin: 24px 0 0;
+    padding-left: 12px;
+    border-left: 2px solid var(--accent);
+    font-size: 13px;
+    line-height: 1.75;
+    color: var(--ink-muted);
+  }
+
+  :global(.theme-b) .featured-posts__grid {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 0;
+  }
+
+  @media (min-width: 640px) and (max-width: 1023px) {
+    .featured-posts__grid {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+  }
+
+  @media (max-width: 639px) {
+    .featured-posts__grid {
+      grid-template-columns: minmax(0, 1fr);
+      gap: 16px;
+    }
+    :global(.theme-b) .featured-posts__grid {
+      gap: 0;
+    }
+  }
+</style>

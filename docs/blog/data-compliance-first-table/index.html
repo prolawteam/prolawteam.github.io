@@ -1,0 +1,106 @@
+<!DOCTYPE html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="color-scheme" content="light"><title>一家公司要做数据合规，第一张表应该是什么？｜张然律师</title><meta name="description" content="数据合规千头万绪从何下手？第一张表应当先把家底摸清——本文讲清数据资产盘点表的字段设计与持续更新机制。"><meta name="robots" content="index,follow"><link rel="canonical" href="https://prolaw.top/blog/data-compliance-first-table/"><link rel="icon" type="image/svg+xml" href="/favicon.svg"><meta property="og:title" content="一家公司要做数据合规，第一张表应该是什么？｜张然律师"><meta property="og:description" content="数据合规千头万绪从何下手？第一张表应当先把家底摸清——本文讲清数据资产盘点表的字段设计与持续更新机制。"><meta property="og:url" content="https://prolaw.top/blog/data-compliance-first-table/"><meta property="og:locale" content="zh_CN"><meta property="og:type" content="article"><meta name="twitter:card" content="summary"><meta name="twitter:title" content="一家公司要做数据合规，第一张表应该是什么？｜张然律师"><meta name="twitter:description" content="数据合规千头万绪从何下手？第一张表应当先把家底摸清——本文讲清数据资产盘点表的字段设计与持续更新机制。"><meta property="article:published_time" content="2026-05-15"><meta property="article:author" content="张凡"><script type="application/ld+json">{"@context":"https://schema.org","@type":"BlogPosting","headline":"一家公司要做数据合规，第一张表应该是什么？","datePublished":"2026-05-15","mainEntityOfPage":"https://prolaw.top/blog/data-compliance-first-table/","inLanguage":"zh-CN","author":{"@type":"Person","name":"张凡"},"isBasedOn":"https://blog.prolaw.top/first-table-for-data-compliance/"}</script><link rel="stylesheet" href="/_astro/BaseLayout.BQHz93IV.css"><link rel="stylesheet" href="/_astro/posts.BbtONvub.css"><style>.article-page[data-astro-cid-zg7dkzxc]{padding:64px 0 88px}.article__header[data-astro-cid-zg7dkzxc]{max-width:840px;margin:0 auto 40px}.article__categories[data-astro-cid-zg7dkzxc]{flex-wrap:wrap;gap:8px;display:flex}.article__category[data-astro-cid-zg7dkzxc]{background:var(--accent-soft);color:var(--accent);border-radius:2px;align-items:center;padding:4px 10px;font-size:12px;line-height:1.5;display:inline-flex}.article__category--group[data-astro-cid-zg7dkzxc]{color:var(--on-accent);background:var(--accent)}a[data-astro-cid-zg7dkzxc].article__category--group:hover{color:var(--on-accent);background:var(--accent-hover)}.article__header[data-astro-cid-zg7dkzxc] h1[data-astro-cid-zg7dkzxc]{font-family:var(--font-display);letter-spacing:.02em;margin:24px 0 20px;font-size:44px;font-weight:600;line-height:1.28}.article__lede[data-astro-cid-zg7dkzxc]{color:var(--ink-muted);margin:0 0 22px;font-size:16px;line-height:1.85}.article__meta[data-astro-cid-zg7dkzxc]{border-bottom:1px solid var(--border);color:var(--ink-muted);flex-wrap:wrap;align-items:center;gap:10px;margin-bottom:32px;padding-bottom:24px;font-size:14px;line-height:1.7;display:flex}.article__meta-dot[data-astro-cid-zg7dkzxc]{color:var(--border)}.article__archive-tag[data-astro-cid-zg7dkzxc]{background:var(--status-bg);color:var(--status-ink);border-radius:2px;padding:2px 8px;font-size:12px}.article__footer[data-astro-cid-zg7dkzxc]{max-width:var(--content-measure);border-top:1px solid var(--border);margin:48px auto 0;padding-top:24px}.article__author-line[data-astro-cid-zg7dkzxc]{color:var(--ink);margin:0 0 14px;font-size:14px;line-height:1.8}.article__author-line[data-astro-cid-zg7dkzxc] a[data-astro-cid-zg7dkzxc]{color:var(--accent);text-underline-offset:4px;text-decoration:underline 1px}.article__author-line[data-astro-cid-zg7dkzxc] a[data-astro-cid-zg7dkzxc]:hover{color:var(--accent-hover);text-decoration-thickness:2px}.article__disclaimer[data-astro-cid-zg7dkzxc]{color:var(--ink-muted);margin:0;font-size:12px;line-height:1.8}.article-nav[data-astro-cid-zg7dkzxc]{max-width:var(--content-measure);margin:40px auto 0}.article-nav__grid[data-astro-cid-zg7dkzxc]{grid-template-columns:repeat(2,minmax(0,1fr));gap:20px;display:grid}.article-nav__item[data-astro-cid-zg7dkzxc]{border:1px solid var(--border);border-radius:var(--radius-md);background:var(--surface);min-height:100px;transition:border-color var(--duration-fast) var(--ease-standard);flex-direction:column;padding:20px 22px;display:flex}.article-nav__item[data-astro-cid-zg7dkzxc]:hover{border-color:var(--accent)}.article-nav__item--next[data-astro-cid-zg7dkzxc]{text-align:right}.article-nav__label[data-astro-cid-zg7dkzxc]{color:var(--ink-muted);margin-bottom:8px;font-size:12px}.article-nav__title[data-astro-cid-zg7dkzxc]{font-family:var(--font-display);font-size:16px;font-weight:600;line-height:1.6}.article-nav__back[data-astro-cid-zg7dkzxc]{text-align:center;margin-top:24px}@media (width<=639px){.article-page[data-astro-cid-zg7dkzxc]{padding:40px 0 56px}.article__header[data-astro-cid-zg7dkzxc] h1[data-astro-cid-zg7dkzxc]{letter-spacing:.02em;font-size:32px;font-weight:600;line-height:1.35}.article__meta[data-astro-cid-zg7dkzxc]{font-size:13px}.article-nav__grid[data-astro-cid-zg7dkzxc]{grid-template-columns:minmax(0,1fr)}.article-nav__item--next[data-astro-cid-zg7dkzxc]{text-align:left}}
+</style></head><body class="theme-c"><a class="skip-link" href="#main">跳至正文</a><header class="site-header" data-astro-cid-nen7h5rs><div class="container site-header__inner" data-astro-cid-nen7h5rs><a class="brand" href="/" aria-label="张然律师团队首页" data-astro-cid-nen7h5rs><span class="brand__seal" aria-hidden="true" data-astro-cid-nen7h5rs><svg class="brand-mark" viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><path d="M24 3.75L41.5 13.875V34.125L24 44.25L6.5 34.125V13.875L24 3.75Z" stroke="currentColor" stroke-width="1.15" opacity=".72"></path><path d="M24 7.25L38.375 15.5625V32.4375L24 40.75L9.625 32.4375V15.5625L24 7.25Z" stroke="currentColor" stroke-width=".65" opacity=".28"></path><path d="M24 11.25V36.25M17.25 37.25H30.75M13.75 16.5H34.25" stroke="currentColor" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round"></path><path d="M24 10.25L21.75 13.25H26.25L24 10.25Z" fill="currentColor"></path><circle cx="24" cy="16.5" r="1.4" fill="currentColor"></circle><path d="M14 17.25L9.25 28.25M14 17.25L18.75 28.25M8 28.25H20C19.4 31.65 17.15 33.75 14 33.75C10.85 33.75 8.6 31.65 8 28.25Z" stroke="currentColor" stroke-width="1.05" stroke-linecap="round" stroke-linejoin="round"></path><path d="M34 17.25L29.25 28.25M34 17.25L38.75 28.25M28 28.25H40C39.4 31.65 37.15 33.75 34 33.75C30.85 33.75 28.6 31.65 28 28.25Z" stroke="currentColor" stroke-width="1.05" stroke-linecap="round" stroke-linejoin="round"></path></svg></span><span class="brand__name" data-astro-cid-nen7h5rs>张然律师团队</span><span class="brand__latin" aria-hidden="true" data-astro-cid-nen7h5rs>ZHANG RAN LAW TEAM</span></a><nav class="site-nav" aria-label="主导航" data-astro-cid-nen7h5rs><a class="site-nav__link" href="/#practice" data-astro-cid-nen7h5rs>业务领域</a><a class="site-nav__link" href="/#articles" data-astro-cid-nen7h5rs>实务文章</a><a class="site-nav__link" href="/#tools" data-astro-cid-nen7h5rs>法律工具</a><a class="site-nav__link" href="/#about" data-astro-cid-nen7h5rs>关于</a><a class="button button--small button--outline" href="/#contact" data-astro-cid-nen7h5rs>联系</a></nav><details class="site-menu" data-astro-cid-nen7h5rs><summary class="site-menu__summary" data-astro-cid-nen7h5rs><span class="visually-hidden" data-astro-cid-nen7h5rs>打开导航</span><span class="site-menu__bars" aria-hidden="true" data-astro-cid-nen7h5rs><i data-astro-cid-nen7h5rs></i><i data-astro-cid-nen7h5rs></i><i data-astro-cid-nen7h5rs></i></span></summary><nav class="site-menu__panel" aria-label="移动端导航" data-astro-cid-nen7h5rs><a class="site-menu__link" href="/#practice" data-astro-cid-nen7h5rs>业务领域</a><a class="site-menu__link" href="/#articles" data-astro-cid-nen7h5rs>实务文章</a><a class="site-menu__link" href="/#tools" data-astro-cid-nen7h5rs>法律工具</a><a class="site-menu__link" href="/#about" data-astro-cid-nen7h5rs>关于</a><a class="site-menu__link site-menu__link--contact" href="/#contact" data-astro-cid-nen7h5rs>联系</a></nav></details></div></header><script type="module">document.querySelectorAll(`.site-menu`).forEach(e=>{e.querySelectorAll(`a`).forEach(t=>{t.addEventListener(`click`,()=>e.removeAttribute(`open`))}),document.addEventListener(`keydown`,t=>{t.key===`Escape`&&e.removeAttribute(`open`)})});</script><main id="main" class="article-page" data-astro-cid-zg7dkzxc><article class="article" data-astro-cid-zg7dkzxc><header class="article__header" data-astro-cid-zg7dkzxc><div class="article__categories" data-astro-cid-zg7dkzxc><a class="article__category article__category--group" href="/blog/?group=compliance-governance" data-astro-cid-zg7dkzxc>合规治理组</a><span class="article__category" data-astro-cid-zg7dkzxc>数据合规与法律科技</span></div><h1 data-astro-cid-zg7dkzxc>一家公司要做数据合规，第一张表应该是什么？</h1><p class="article__lede" data-astro-cid-zg7dkzxc>数据合规千头万绪从何下手？第一张表应当先把家底摸清——本文讲清数据资产盘点表的字段设计与持续更新机制。</p><div class="article__meta" data-astro-cid-zg7dkzxc><time datetime="2026-05-15" data-astro-cid-zg7dkzxc>2026.05.15</time><span class="article__meta-dot" aria-hidden="true" data-astro-cid-zg7dkzxc>·</span><span data-astro-cid-zg7dkzxc>作者：张凡</span><span class="article__meta-dot" aria-hidden="true" data-astro-cid-zg7dkzxc>·</span><span class="article__archive-tag" data-astro-cid-zg7dkzxc>旧站归档</span></div></header><div class="prose" data-astro-cid-zg7dkzxc><p>企业启动数据合规项目时，最常见的误区是先写制度。制度写得越快，落地时越容易发现一个尴尬事实：公司到底有哪些数据、在哪些系统、被谁使用、通过哪些接口流转，没人能完整说清。合规不是从模板开始，而是从盘点开始。第一张表，通常应当是“数据资产台账”，并尽快延伸成处理活动、接口和权限三张配套台账。</p>
+<img src="/images/posts/data-ledger-JVIL-0077f55034.png" decoding="async" alt="数据合规四张基础台账" />
+<h2 id="为什么第一张表不是制度清单">为什么第一张表不是制度清单</h2>
+<p>制度回答“应该怎么做”，台账回答“现在是什么”。如果没有现状，制度只能写原则：合法、正当、必要、安全、留痕、最小授权。这些原则没有错，但无法指导整改。比如制度要求敏感个人信息加密保存，企业却不知道哪些表里存了身份证号、银行卡号、精确定位；制度要求第三方共享要审批，但接口平台没有外发清单；制度要求离职关闭权限，但没人知道员工在哪些系统有账号。</p>
+<p>因此，数据合规第一步应当建立可核查的事实底图。这个底图不一定一开始完美，但必须可迭代、可追责、可对照系统。</p>
+<h2 id="第一张表数据资产台账">第一张表：数据资产台账</h2>
+<p>数据资产台账的目标，是回答“公司拥有什么数据”。它应至少包括：数据名称、字段范围、数据类型、是否个人信息、是否敏感个人信息、来源、所属业务、所属系统、存储位置、数据规模、负责人、使用场景、留存期限、安全措施。</p>
+<img src="/images/posts/photo-1551288049-bebda4e38f71-13411f488c.jpg" decoding="async" alt="数据资产盘点与指标看板" />
+<table>
+<thead>
+<tr>
+<th>字段</th>
+<th>说明</th>
+<th>审计价值</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>数据名称</td>
+<td>如会员基础信息、订单信息、客服录音</td>
+<td>形成统一口径</td>
+</tr>
+<tr>
+<td>字段范围</td>
+<td>手机号、地址、订单号、IP、设备号</td>
+<td>判断必要性和敏感性</td>
+</tr>
+<tr>
+<td>来源</td>
+<td>用户提交、系统生成、第三方导入</td>
+<td>核对合法来源</td>
+</tr>
+<tr>
+<td>系统位置</td>
+<td>数据库、对象存储、日志、BI</td>
+<td>支撑删除和权限控制</td>
+</tr>
+<tr>
+<td>负责人</td>
+<td>业务 Owner、系统 Owner</td>
+<td>防止无人负责</td>
+</tr>
+<tr>
+<td>留存期限</td>
+<td>法定期限、业务期限、约定期限</td>
+<td>支撑到期删除</td>
+</tr>
+</tbody>
+</table>
+<p>这张表不应只由法务填写。法务能定义合规字段，业务知道目的，研发知道系统和接口，安全知道权限和日志。最好的做法是让系统清单、数据库扫描、接口网关、数据仓库和人工访谈互相校验。</p>
+<h2 id="第二张表个人信息处理活动台账">第二张表：个人信息处理活动台账</h2>
+<p>数据资产台账回答“有什么”，处理活动台账回答“为什么处理、怎么处理”。同一类数据在不同活动中的合规基础可能完全不同。手机号用于注册登录，可能基于提供服务所必需；用于营销短信，可能需要单独同意或退订机制；用于风控模型，可能涉及自动化决策和影响评估。</p>
+<p>处理活动台账应包括处理目的、处理方式、个人信息种类、敏感属性、处理依据、告知方式、同意记录、保存期限、对外提供、委托处理、自动化决策、出境情况、影响评估、负责人。个人信息保护法第五十五条列明若干需要事前进行个人信息保护影响评估并记录处理情况的情形，包括处理敏感个人信息、自动化决策、委托处理或向他人提供、公开个人信息、向境外提供个人信息，以及其他对个人权益有重大影响的活动。</p>
+<p>这张表的实务意义很强：当发生投诉、审计或监管问询时，企业需要证明某项处理活动的目的、必要性、告知同意和保护措施，而不是临时拼材料。</p>
+<h2 id="第三张表接口台账">第三张表：接口台账</h2>
+<p>数据合规项目中最容易漏的是接口。企业对数据库比较敏感，却常常忽略 API、消息队列、SDK、埋点、SFTP、手工导出和报表订阅。接口台账要回答“数据如何流动”。</p>
+<p>接口台账建议记录接口名称、调用方、提供方、传输字段、调用目的、频率、鉴权方式、加密方式、是否对外、第三方名称、合同或审批编号、上线时间、下线条件、日志位置。对外接口还要补充接收方处理目的、处理方式、安全措施、再共享限制和删除返还机制。</p>
+<p>接口台账有两个典型用途。第一，发现“无主接口”：业务已经下线，接口仍在跑。第二，发现“字段漂移”：最初只传订单号，后来为了方便排查问题加上传手机号和地址，却没有重新评估和告知。</p>
+<h2 id="第四张表权限台账">第四张表：权限台账</h2>
+<p>权限台账回答“谁能看、谁能改、谁能导出”。它不是把账号列表导出来就结束，而要把角色、岗位、数据范围、操作类型、审批依据、授权期限和日志能力关联起来。个人信息保护中的最小必要原则，最终要落到权限上。</p>
+<p>权限台账至少应覆盖后台系统、数据库、数据仓库、客服系统、运营平台、日志平台、对象存储、代码仓库、云控制台和第三方 SaaS。尤其要看管理员、外包人员、实习生、离职转岗人员、共享账号和临时权限。权限台账与数据资产台账联动后，企业才能回答：哪些岗位能访问敏感个人信息？哪些岗位能批量导出？是否有审批和留痕？</p>
+<h2 id="四张表如何联动">四张表如何联动</h2>
+<table>
+<thead>
+<tr>
+<th>台账</th>
+<th>核心问题</th>
+<th>主要责任方</th>
+<th>输出结果</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>数据资产台账</td>
+<td>有什么数据</td>
+<td>数据治理、研发、业务</td>
+<td>字段级资产地图</td>
+</tr>
+<tr>
+<td>处理活动台账</td>
+<td>为什么处理</td>
+<td>法务、合规、业务</td>
+<td>合法性和必要性说明</td>
+</tr>
+<tr>
+<td>接口台账</td>
+<td>数据流向哪里</td>
+<td>架构、研发、安全</td>
+<td>共享、委托、出境线索</td>
+</tr>
+<tr>
+<td>权限台账</td>
+<td>谁能使用数据</td>
+<td>安全、IT、系统 Owner</td>
+<td>最小授权和审计留痕</td>
+</tr>
+</tbody>
+</table>
+<p>如果只能先做一张表，建议从数据资产台账开始；如果企业已明确要做个人信息保护专项，数据资产台账和处理活动台账应同步推进。前者是字段和系统视角，后者是目的和法律视角，缺一不可。</p>
+<h2 id="不要追求一次盘完">不要追求一次盘完</h2>
+<p>许多企业卡在第一步，是因为想把全公司所有数据一次盘清。这不现实。更可行的路径是按风险排序：先盘涉及大量个人信息、敏感个人信息、对外共享、自动化决策、数据出境、投诉高发的业务；再扩展到一般业务。每轮盘点都要沉淀标准字段和责任机制，让台账成为日常变更流程的一部分。</p>
+<img src="/images/posts/photo-1543286386-713bdd548da4-d0d70b5ae8.jpg" decoding="async" alt="数据治理台账的持续更新" />
+<h2 id="结语第一张表是组织记忆">结语：第一张表是组织记忆</h2>
+<p>数据合规的第一张表，不只是给监管看的材料，而是企业理解自身数据活动的组织记忆。它让法务不再只讲原则，让研发知道哪些字段不能随便加，让产品在需求阶段考虑必要性，让安全能把权限和日志落到具体数据上。没有台账，合规只能靠印象；有了台账，整改才有抓手。</p>
+</div><footer class="article__footer" data-astro-cid-zg7dkzxc><p class="article__author-line" data-astro-cid-zg7dkzxc>本文作者：张凡。原文归档自「合法请求」站点，<a href="https://blog.prolaw.top/first-table-for-data-compliance/" target="_blank" rel="nofollow noopener noreferrer" data-astro-cid-zg7dkzxc>原文链接</a></p><p class="article__disclaimer" data-astro-cid-zg7dkzxc>本站内容系张然律师个人法律实务经验与工具方法的记录与分享，不构成针对任何具体案件的法律意见。文中涉及的既往案例与办案数据仅为客观经历陈述，不构成对任何未来案件结果的承诺。如需法律帮助，请结合具体情况咨询执业律师。</p></footer><nav class="article-nav" aria-label="文章导航" data-astro-cid-zg7dkzxc><div class="article-nav__grid" data-astro-cid-zg7dkzxc><a class="article-nav__item" href="/blog/data-minimization-product-practice/" data-astro-cid-zg7dkzxc><span class="article-nav__label" data-astro-cid-zg7dkzxc>上一篇</span><span class="article-nav__title" data-astro-cid-zg7dkzxc>从法务视角看“最小必要”：产品经理到底该怎么落地？</span></a><a class="article-nav__item article-nav__item--next" href="/blog/china-ai-scenario-governance/" data-astro-cid-zg7dkzxc><span class="article-nav__label" data-astro-cid-zg7dkzxc>下一篇</span><span class="article-nav__title" data-astro-cid-zg7dkzxc>中国人工智能治理进入场景化阶段：从个人信息、AI 应用乱象到拟人化互动与智能体</span></a></div><div class="article-nav__back" data-astro-cid-zg7dkzxc><a class="text-link" href="/blog/" data-astro-cid-zg7dkzxc>返回文章列表</a></div></nav></article></main><footer class="site-footer" id="contact" data-astro-cid-ubqjqawr><div class="container" data-astro-cid-ubqjqawr><div class="site-footer__main" data-astro-cid-ubqjqawr><div class="site-footer__contact" data-astro-cid-ubqjqawr><p class="site-footer__eyebrow" data-astro-cid-ubqjqawr>CONTACT</p><h2 data-astro-cid-ubqjqawr>法律问题，从清晰沟通开始。</h2><a class="site-footer__email" href="mailto:zhangran@prolaw.top" data-astro-cid-ubqjqawr>zhangran@prolaw.top</a></div><div class="site-footer__links" data-astro-cid-ubqjqawr><a class="site-footer__github" href="https://github.com/prolawteam" target="_blank" rel="noopener noreferrer" data-astro-cid-ubqjqawr>GitHub · prolawteam<span class="visually-hidden" data-astro-cid-ubqjqawr>（外部链接）</span></a></div></div><div class="site-footer__bottom" data-astro-cid-ubqjqawr><p class="site-footer__copyright" data-astro-cid-ubqjqawr>© 张然律师团队</p><p class="site-footer__disclaimer" data-astro-cid-ubqjqawr>本站内容系张然律师个人法律实务经验与工具方法的记录与分享，不构成针对任何具体案件的法律意见。文中涉及的既往案例与办案数据仅为客观经历陈述，不构成对任何未来案件结果的承诺。如需法律帮助，请结合具体情况咨询执业律师。</p></div></div></footer></body></html>
