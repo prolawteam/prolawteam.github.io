@@ -1,17 +1,64 @@
 ---
 import BaseLayout from '../layouts/BaseLayout.astro';
+import Header from '../components/Header.astro';
+import ContactFooter from '../components/ContactFooter.astro';
+import { SITE } from '../data/site';
 ---
 
-<BaseLayout title="页面未找到｜张然律师团队" description="页面未找到" theme="c" noindex={true}>
-  <main style="min-height: 60vh; display: grid; place-items: center; padding: 80px 20px; text-align: center;">
-    <div>
-      <p style="letter-spacing: .2em; color: var(--accent); font-size: 14px;">404</p>
-      <h1 style="margin: 12px 0 16px; font-size: 32px;">这个页面暂时找不到</h1>
-      <p style="margin: 0 0 28px; color: var(--ink-muted);">您访问的链接可能已调整，欢迎从首页或实务文章列表继续浏览。</p>
-      <div style="display: flex; gap: 12px; justify-content: center; flex-wrap: wrap;">
+<BaseLayout title={`页面未找到｜${SITE.teamName}`} description="你访问的页面不存在或已移动。" theme="c" noindex={true}>
+  <Header />
+  <main id="main" class="not-found">
+    <div class="container not-found__inner">
+      <p class="section-heading__eyebrow">404 · PAGE NOT FOUND</p>
+      <h1>这一页暂时找不到</h1>
+      <p>链接可能已经调整。你可以返回首页，或前往实务文章继续阅读。</p>
+      <div class="not-found__actions">
         <a class="button button--primary" href="/">返回首页</a>
-        <a class="button button--outline" href="/blog/">阅读实务文章</a>
+        <a class="button button--outline" href="/blog/">查看实务文章</a>
       </div>
     </div>
   </main>
+  <ContactFooter />
 </BaseLayout>
+
+<style>
+  .not-found {
+    display: flex;
+    align-items: center;
+    min-height: 58vh;
+    padding: 80px 0;
+  }
+
+  .not-found__inner {
+    max-width: 760px;
+  }
+
+  .not-found h1 {
+    margin: 0;
+    font-family: var(--font-display);
+    font-size: 46px;
+    font-weight: 500;
+  }
+
+  .not-found p:not(.section-heading__eyebrow) {
+    margin: 22px 0 0;
+    color: var(--ink-muted);
+  }
+
+  .not-found__actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 14px;
+    margin-top: 32px;
+  }
+
+  @media (max-width: 639px) {
+    .not-found {
+      padding: 64px 0;
+    }
+
+    .not-found h1 {
+      font-size: 34px;
+    }
+  }
+</style>

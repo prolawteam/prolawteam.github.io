@@ -11,7 +11,7 @@ draft: false
 2026 年 4 月到 5 月，中国人工智能治理连续释放了四个强信号：个人信息保护专项行动、拟人化互动服务管理规则、整治 AI 应用乱象专项行动、智能体规范应用与创新发展实施意见。它们不是彼此孤立的政策动作，而是在共同描绘一个更清晰的治理转向：监管关注点正在从“有没有模型能力”扩展到“模型能力被谁调用、用什么数据训练和运行、以什么方式影响用户、在什么边界内自动行动”。
 
 <figure class="wp-block-image size-large">
-<img src="/images/posts/ai-governance-hero.png" class="wp-image-71" loading="lazy" decoding="async" srcset="https://blog.prolaw.top/wp-content/uploads/2026/05/ai-governance-hero.png 1600w, https://blog.prolaw.top/wp-content/uploads/2026/05/ai-governance-hero-300x169.png 300w, https://blog.prolaw.top/wp-content/uploads/2026/05/ai-governance-hero-1024x576.png 1024w, https://blog.prolaw.top/wp-content/uploads/2026/05/ai-governance-hero-768x432.png 768w, https://blog.prolaw.top/wp-content/uploads/2026/05/ai-governance-hero-1536x864.png 1536w" sizes="auto, (max-width: 1600px) 100vw, 1600px" width="1600" height="900" alt="中国人工智能治理框架信息图" />
+<img src="/images/posts/ai-governance-hero.png" class="wp-image-71" loading="lazy" decoding="async" width="1600" height="900" alt="中国人工智能治理框架信息图" />
 <figcaption>中国人工智能治理正在从模型治理走向应用、数据、交互和智能体行为的综合治理。</figcaption>
 </figure>
 
@@ -22,7 +22,7 @@ draft: false
 4 月 2 日，中央网信办、工业和信息化部、公安部、市场监管总局发布个人信息保护系列专项行动公告，重点覆盖 App、SDK、互联网广告、教育、交通、医疗、金融等场景。4 月 10 日，国家网信办、工信部、公安部、广电总局公布《人工智能拟人化互动服务管理暂行办法》，把虚拟伴侣、情感陪伴、拟人化客服等具有持续交互和情感影响的服务纳入专门治理。4 月 30 日，中央网信办部署为期 4 个月的“清朗·整治 AI 应用乱象”专项行动，直指生成式 AI 应用中的备案、安全审核、训练语料、数据投毒、合成内容标识、虚假信息等问题。5 月 8 日，国家网信办等部门发布智能体规范应用与创新发展实施意见，开始把 AI Agent 的身份、权限、日志、标准、评估认证和跨境合规纳入治理视野。
 
 <figure class="wp-block-image size-large">
-<img src="/images/posts/ai-governance-timeline.png" class="wp-image-73" loading="lazy" decoding="async" srcset="https://blog.prolaw.top/wp-content/uploads/2026/05/ai-governance-timeline.png 1400w, https://blog.prolaw.top/wp-content/uploads/2026/05/ai-governance-timeline-300x182.png 300w, https://blog.prolaw.top/wp-content/uploads/2026/05/ai-governance-timeline-1024x622.png 1024w, https://blog.prolaw.top/wp-content/uploads/2026/05/ai-governance-timeline-768x466.png 768w" sizes="auto, (max-width: 1400px) 100vw, 1400px" width="1400" height="850" alt="2026年中国AI治理四个近期信号时间轴" />
+<img src="/images/posts/ai-governance-timeline.png" class="wp-image-73" loading="lazy" decoding="async" width="1400" height="850" alt="2026年中国AI治理四个近期信号时间轴" />
 <figcaption>2026 年 4 月至 5 月，四项政策动作共同构成中国 AI 治理的近期主线。</figcaption>
 </figure>
 
@@ -188,7 +188,7 @@ draft: false
 智能体实施意见中提到的标准体系、评估认证、数字身份、行业应用、开放生态和海外合规，释放出一个信号：监管并不否定智能体创新，反而希望通过标准化和场景化机制推动高价值落地。但这种鼓励不是无边界的。未来合规能力可能成为智能体产品的市场准入要素，尤其在政务、金融、医疗、教育、交通、能源、工业制造等领域，客户会要求供应商说明智能体的权限模型、审计日志、数据隔离、模型安全、应急处置和供应链安全。
 
 <figure class="wp-block-image size-large">
-<img src="/images/posts/ai-governance-matrix.png" class="wp-image-72" loading="lazy" decoding="async" srcset="https://blog.prolaw.top/wp-content/uploads/2026/05/ai-governance-matrix.png 1400w, https://blog.prolaw.top/wp-content/uploads/2026/05/ai-governance-matrix-300x193.png 300w, https://blog.prolaw.top/wp-content/uploads/2026/05/ai-governance-matrix-1024x658.png 1024w, https://blog.prolaw.top/wp-content/uploads/2026/05/ai-governance-matrix-768x494.png 768w" sizes="auto, (max-width: 1400px) 100vw, 1400px" width="1400" height="900" alt="AI产品合规风险矩阵信息图" />
+<img src="/images/posts/ai-governance-matrix.png" class="wp-image-72" loading="lazy" decoding="async" width="1400" height="900" alt="AI产品合规风险矩阵信息图" />
 <figcaption>企业可以用风险矩阵把监管要求转化为产品上线前的控制点。</figcaption>
 </figure>
 

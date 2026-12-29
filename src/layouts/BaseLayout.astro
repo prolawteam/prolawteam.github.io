@@ -42,6 +42,7 @@ const canonical = new URL(cleanPath, siteOrigin).href;
     <meta name="robots" content={noindex ? 'noindex,follow' : 'index,follow'} />
     <link rel="canonical" href={canonical} />
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="alternate" type="application/rss+xml" title="张然律师团队｜实务文章" href={new URL('/rss.xml', siteOrigin).href} />
     <meta property="og:title" content={title} />
     <meta property="og:description" content={description} />
     <meta property="og:url" content={canonical} />
