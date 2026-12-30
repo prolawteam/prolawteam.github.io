@@ -19,6 +19,13 @@ import { SITE } from '../data/site';
     </div>
     <div class="site-footer__bottom">
       <p class="site-footer__copyright">© {SITE.teamName}</p>
+      <p class="site-footer__license">
+        代码采用
+        <a href="https://github.com/prolawteam/prolawteam.github.io/blob/main/LICENSE" target="_blank" rel="noopener noreferrer">Apache License 2.0</a>
+        许可 · 文章内容采用
+        <a href="https://github.com/prolawteam/prolawteam.github.io/blob/main/LICENSE-CONTENT" target="_blank" rel="noopener noreferrer">CC BY-NC-ND 4.0</a>
+        许可
+      </p>
       <p class="site-footer__disclaimer">{SITE.disclaimer}</p>
     </div>
   </div>
@@ -106,6 +113,24 @@ import { SITE } from '../data/site';
     margin: 0 0 10px;
     font-size: 13px;
     color: var(--footer-muted);
+  }
+
+  .site-footer__license {
+    margin: 0 0 12px;
+    font-size: 12px;
+    line-height: 1.8;
+    color: var(--footer-muted);
+  }
+
+  .site-footer__license a {
+    color: var(--footer-ink);
+    text-decoration: underline;
+    text-decoration-color: rgba(247, 242, 232, .35);
+    text-underline-offset: 3px;
+  }
+
+  .site-footer__license a:hover {
+    text-decoration-color: currentColor;
   }
 
   .site-footer__disclaimer {

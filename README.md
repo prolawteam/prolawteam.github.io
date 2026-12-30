@@ -2,6 +2,19 @@
 
 张然律师团队的静态官方网站，使用 Astro 构建，发布于 GitHub Pages。
 
+## 许可证（License）
+
+Copyright (c) 2026 张然律师团队 (Zhang Ran Law Team)。本仓库采用分轨许可（详见 [`NOTICE`](./NOTICE)）：
+
+| 资产范围 | 许可证 | 许可证文件 |
+| --- | --- | --- |
+| **代码**：除下方内容资产外的所有源代码、页面模板代码、组件、样式、配置与构建脚本 | [Apache License 2.0](https://www.apache.org/licenses/LICENSE-2.0) | [`LICENSE`](./LICENSE) |
+| **内容**：`src/content/` 文章文稿及其网页正文 / `.md` / 摘要衍生文本，以及 `public/images/posts/` 文章配图 | [CC BY-NC-ND 4.0](https://creativecommons.org/licenses/by-nc-nd/4.0/deed.zh-hans)（英文法律正文见 `LICENSE-CONTENT`） | [`LICENSE-CONTENT`](./LICENSE-CONTENT) |
+
+- 文章内容可在遵守「署名（BY）· 非商业性使用（NC）· 禁止演绎（ND）」的前提下原样转载，并注明「张然律师团队」及原文链接。
+- 超出上述范围的使用（如商业使用、翻译、改编）请联系作者获取单独许可：`zhangran@prolaw.top`。
+- 第三方开源依赖适用其各自许可证；文章中引用的第三方作品权利归原权利人所有。
+
 ## 本地开发
 
 ```bash

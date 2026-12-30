@@ -1,0 +1,24 @@
+张然律师团队官方网站（prolaw.top）
+Copyright 2026 张然律师团队 (Zhang Ran Law Team)
+
+本仓库采用分轨许可（Dual License）：代码适用 Apache License 2.0，内容资产适用 CC BY-NC-ND 4.0。
+
+1. 代码许可（Apache License, Version 2.0）
+   适用文件：除下方第 2 条列明的内容资产之外的本仓库全部源代码、页面模板代码、组件、布局、样式、配置与构建脚本（包括但不限于 astro.config.mjs、package.json、tsconfig.json、src/components/、src/layouts/、src/styles/、src/utils/、src/pages/ 中的页面与端点代码、scripts/ 等）。
+   许可证全文见同目录 LICENSE 文件（https://www.apache.org/licenses/LICENSE-2.0）。
+
+2. 内容许可（Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International，CC BY-NC-ND 4.0）
+   适用资产：
+   - src/content/ 目录下的文章文稿，以及由其直接生成或摘录的网页正文、/blog/<slug>/index.md、RSS 摘要与 /llms.txt 中的文章摘要文字；
+   - public/images/posts/ 目录下的文章配图。
+   许可证全文见同目录 LICENSE-CONTENT 文件；通俗说明（非法律正文）见：
+   https://creativecommons.org/licenses/by-nc-nd/4.0/deed.zh-hans
+   在遵守署名（BY）、非商业性使用（NC）、禁止演绎（ND）的前提下，他人可原样转载上述内容并注明作者「张然律师团队」及原文链接。
+
+3. 第三方材料与依赖
+   本仓库通过包管理工具引入的第三方开源软件包（如 Astro、Sharp 等）适用其各自的开源许可证，不因本声明而改变。
+   文章中引用的第三方作品（如第三方观点、图表或摄影图片等），其权利归原权利人所有，不在本仓库内容许可授权范围内；依法不受著作权法保护的法律法规、国家机关官方文件等不在此限。
+
+超出 CC BY-NC-ND 4.0 默认授权范围的使用（包括但不限于商业性使用、翻译、改编、制作衍生精编版本），请联系作者获取单独许可：zhangran@prolaw.top
+
+免责声明：本站及本仓库内容仅为法律实务经验与知识分享，不构成针对任何具体案件的法律意见。
