@@ -27,7 +27,7 @@ export const CATEGORY_VOCABULARY = [
 
 export const HERO_TAGS = [
   '合肥市行政复议公议员',
-  '连续三年年度公益律师',
+  '连续五年年度公益律师',
 ] as const;
 
 export const PRACTICE_AREAS = [
@@ -102,7 +102,7 @@ export const SKILLS = [
 export const TIMELINE = [
   {
     label: '公益服务',
-    title: '连续三年获评律所总所年度公益律师',
+    title: '连续五年获评律所总所年度公益律师',
     detail: '',
   },
   {
