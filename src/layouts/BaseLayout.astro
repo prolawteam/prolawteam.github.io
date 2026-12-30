@@ -13,6 +13,7 @@ interface Props {
   jsonLd?: Record<string, unknown>;
   publishedTime?: string;
   articleAuthor?: string;
+  markdownUrl?: string;
 }
 
 const {
@@ -24,6 +25,7 @@ const {
   jsonLd,
   publishedTime,
   articleAuthor,
+  markdownUrl,
 } = Astro.props;
 
 const siteOrigin = Astro.site ?? new URL('https://prolaw.top');
@@ -43,6 +45,7 @@ const canonical = new URL(cleanPath, siteOrigin).href;
     <link rel="canonical" href={canonical} />
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
     <link rel="alternate" type="application/rss+xml" title="张然律师团队｜实务文章" href={new URL('/rss.xml', siteOrigin).href} />
+    {markdownUrl && <link rel="alternate" type="text/markdown" href={markdownUrl} />}
     <meta property="og:title" content={title} />
     <meta property="og:description" content={description} />
     <meta property="og:url" content={canonical} />

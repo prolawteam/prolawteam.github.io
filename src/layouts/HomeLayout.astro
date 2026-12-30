@@ -16,9 +16,45 @@ interface Props {
 
 const { theme } = Astro.props;
 const title = SITE.homeTitle;
+const origin = Astro.site ?? new URL('https://prolaw.top');
+const orgId = new URL('/#organization', origin).href;
+const jsonLd = {
+  '@context': 'https://schema.org',
+  '@graph': [
+    {
+      '@type': 'Organization',
+      '@id': orgId,
+      name: SITE.teamName,
+      alternateName: SITE.brandLatin,
+      url: new URL('/', origin).href,
+      logo: new URL('/favicon.svg', origin).href,
+      description: SITE.homeDescription,
+      email: SITE.email,
+      sameAs: [SITE.github],
+      contactPoint: [
+        {
+          '@type': 'ContactPoint',
+          contactType: 'legal consultation',
+          email: SITE.email,
+          availableLanguage: ['zh-CN'],
+        },
+      ],
+    },
+    {
+      '@type': 'WebSite',
+      '@id': new URL('/#website', origin).href,
+      name: SITE.teamName,
+      alternateName: SITE.brandLatin,
+      url: new URL('/', origin).href,
+      description: SITE.homeDescription,
+      inLanguage: 'zh-CN',
+      publisher: { '@id': orgId },
+    },
+  ],
+};
 ---
 
-<BaseLayout title={title} description={SITE.homeDescription} theme={theme} noindex={false} ogType="website">
+<BaseLayout title={title} description={SITE.homeDescription} theme={theme} noindex={false} ogType="website" jsonLd={jsonLd}>
   <Header homeHref="/" />
   <main id="main">
     <Hero theme={theme} />

@@ -1,0 +1,42 @@
+# 张然律师团队
+
+> 张然律师团队围绕合同商事、劳动用工、合规治理、非诉尽调与婚姻家事，分享法律实务文章与工具方法。
+
+张然律师团队（执业律师张然，北京尚公（合肥）律师事务所）官方网站，分享合同商事、劳动用工、合规治理、非诉尽调与婚姻家事等方向的法律实务研究与工具方法。
+
+## 给 AI Agent 的说明
+
+- 每篇文章均提供纯 Markdown 版本：`/blog/<slug>/index.md`（文章 HTML 亦通过 `<link rel="alternate" type="text/markdown">` 声明）。
+- 下方文章主链接直接指向纯 Markdown 版本，方便直接读取；条目末尾附网页版（Canonical）地址。
+- 本站内容仅为法律实务经验与知识分享，不构成针对具体案件的法律意见。
+
+## 站点入口
+
+- [首页](https://prolaw.top/): 团队介绍、业务领域与精选文章
+- [实务文章列表](https://prolaw.top/blog/): 全部文章按专业组浏览
+- [RSS 订阅](https://prolaw.top/rss.xml): 最新文章标题、链接与摘要（XML）
+- [Sitemap](https://prolaw.top/sitemap.xml): 全站页面索引（XML）
+
+## 合同与公司商事
+
+- [最高法第50批商标指导性案例：六件要案的裁判规则与合规清单](https://prolaw.top/blog/trademark-guiding-cases-batch-50/index.md): 最高法第50批指导性案例（280—285号）覆盖正当使用、地理标志证明商标、混淆认定、驰名商标跨类保护、短语显著特征与在先域名权益。本文逐案拆解裁判逻辑，并梳理2027年新《商标法》施行衔接与企业自查清单。（网页版：https://prolaw.top/blog/trademark-guiding-cases-batch-50/）
+
+## 数据合规与法律科技
+
+- [平台经济首个强制性国标解读：资质审核、公示与异常处置的规则重构](https://prolaw.top/blog/platform-qualification-review-mandatory-gb-2026/index.md): 市监总局批准发布平台经济领域首个强制性国家标准。本文厘清正式文本待挂网的时间差，拆解入驻核验、前置经营闸门、公示字段并集、梯次异常处置与责任传导链，并给出平台规则修订与数据合规清单。（网页版：https://prolaw.top/blog/platform-qualification-review-mandatory-gb-2026/）
+- [币安 63 亿美元失窃：被穿透的不是私钥，而是授权链](https://prolaw.top/blog/binance-authorization-chain/index.md): 从币安重大安全事件切入，拆解授权链与签名权限如何在私钥未泄露的情况下被穿透，给个人与企业的账户安全防线敲响警钟。（网页版：https://prolaw.top/blog/binance-authorization-chain/）
+- [10万人门槛下的合规减负：《小型个人信息处理者个人信息保护简化措施规定》的现实意义与落地清单](https://prolaw.top/blog/small-pi-processor-simplified-rules/index.md): 面对 10 万人处理门槛新规，梳理小型个人信息处理者可以简化的合规义务与不能踩的红线，附可直接对照落地的减负清单。（网页版：https://prolaw.top/blog/small-pi-processor-simplified-rules/）
+- [欧盟委员会对AliExpress处以5.5亿欧元罚款：违反《数字服务法》](https://prolaw.top/blog/eu-dsa-aliexpress-fine/index.md): 欧盟对速卖通开出 5.5 亿欧元罚单背后，解析《数字服务法》下超大型平台在产品风险治理与合规体系上的硬性义务。（网页版：https://prolaw.top/blog/eu-dsa-aliexpress-fine/）
+- [限制人身自由的绝对法律保留 vs. 个人境外投资的相对保留——以《国务院关于对外投资的规定》（国务院令第837号）为切入](https://prolaw.top/blog/foreign-investment-legal-reservation/index.md): 从限制人身自由的绝对法律保留谈到个人境外投资的法律边界，结合国务院令第 837 号探讨出境投资监管的权力边界。（网页版：https://prolaw.top/blog/foreign-investment-legal-reservation/）
+- [当“测评”不再只是种草：一份《网络测评活动规范》的深层解读](https://prolaw.top/blog/online-review-regulation-analysis/index.md): 种草测评不再只是商业推广：《网络测评活动规范》下，测评博主、MCN 机构与品牌方各自面临哪些责任重构。（网页版：https://prolaw.top/blog/online-review-regulation-analysis/）
+- [数字泔水治理的司法里程碑：全国首例AI代写“种草笔记”不正当竞争案评析](https://prolaw.top/blog/ai-content-unfair-competition-case/index.md): 评析全国首例 AI 代写种草笔记不正当竞争案，看法院如何为低质批量 AI 生成内容划界，以及平台与使用者的合规注意义务。（网页版：https://prolaw.top/blog/ai-content-unfair-competition-case/）
+- [数据出境进入“清单时代”](https://prolaw.top/blog/cross-border-data-list-era/index.md): 数据出境监管迈向清单化管理：梳理自由贸易试验区负面清单制度的操作逻辑，帮企业判断自身出境业务能否适用豁免。（网页版：https://prolaw.top/blog/cross-border-data-list-era/）
+- [香港网站、App、小程序隐私政策与用户协议怎么写：PDPO 法律依据、地区对比与案例清单](https://prolaw.top/blog/hong-kong-pdpo-privacy-guide/index.md): 面向香港业务场景，系统拆解 PDPO 下隐私政策与用户协议的必备条款、常见踩坑点及与内地个保法的核心差异。（网页版：https://prolaw.top/blog/hong-kong-pdpo-privacy-guide/）
+- [中国人工智能治理进入场景化阶段：从个人信息、AI 应用乱象到拟人化互动与智能体](https://prolaw.top/blog/china-ai-scenario-governance/index.md): 从个人信息保护到拟人化互动与智能体监管，梳理中国人工智能治理向具体应用场景下沉的最新规则脉络。（网页版：https://prolaw.top/blog/china-ai-scenario-governance/）
+- [一家公司要做数据合规，第一张表应该是什么？](https://prolaw.top/blog/data-compliance-first-table/index.md): 数据合规千头万绪从何下手？第一张表应当先把家底摸清——本文讲清数据资产盘点表的字段设计与持续更新机制。（网页版：https://prolaw.top/blog/data-compliance-first-table/）
+- [从法务视角看“最小必要”：产品经理到底该怎么落地？](https://prolaw.top/blog/data-minimization-product-practice/index.md): 「最小必要」不能只写在隐私政策里：站在法务与产品经理协作视角，给出 App 权限申请与信息采集的实操落地方法。（网页版：https://prolaw.top/blog/data-minimization-product-practice/）
+- [企业内部使用大模型，算不算提供生成式 AI 服务？](https://prolaw.top/blog/enterprise-internal-llm-genai/index.md): 员工在公司内部使用大模型办公，是否落入生成式 AI 服务的监管范畴？厘清内部部署与对外服务的界定标准及数据保密风险。（网页版：https://prolaw.top/blog/enterprise-internal-llm-genai/）
+- [HTTP、HTTPS、证书与数据传输加密：从技术原理到中国、香港、欧盟合规要求](https://prolaw.top/blog/https-encryption-compliance/index.md): 从加密握手原理到国内、香港、欧盟的合规要求，通俗讲清 HTTPS、证书与数据传输加密在合规审查中的真正作用。（网页版：https://prolaw.top/blog/https-encryption-compliance/）
+- [爱尔兰调查 Shein 数据出境：GDPR 第五章下的合规压力与平台治理拐点](https://prolaw.top/blog/ireland-shein-gdpr-transfer/index.md): 爱尔兰对 Shein 数据出境调查的背后，解析 GDPR 第五章下欧美与中欧数据传输机制的合规压力与平台治理拐点。（网页版：https://prolaw.top/blog/ireland-shein-gdpr-transfer/）
+- [个人信息处理活动记录：不是写给监管看的，是写给自己救命的](https://prolaw.top/blog/pi-processing-records/index.md): 个人信息处理活动记录（RoPA）不是写给监管看的门面工程：在发生争议时，它往往是企业自证清白的关键证据链。（网页版：https://prolaw.top/blog/pi-processing-records/）
+- [个人信息保护合规审计，到底审什么？](https://prolaw.top/blog/pipl-compliance-audit-scope/index.md): 个保合规审计不是走形式：拆解审计对象、数据资产台账与制度执行三大层面，说明企业真正该审什么、怎么留痕。（网页版：https://prolaw.top/blog/pipl-compliance-audit-scope/）

@@ -32,6 +32,7 @@ const group = getArticleGroup(entry.data.group);
 const lede = getPostDescription(entry);
 const seoDescription = (entry.data.description && lede ? lede : lede || SITE.homeDescription).slice(0, 140);
 const canonical = new URL(`/blog/${entry.id}/`, Astro.site ?? 'https://prolaw.top').href;
+const markdownUrl = new URL(`/blog/${entry.id}/index.md`, Astro.site ?? 'https://prolaw.top').href;
 const jsonLd = {
   '@context': 'https://schema.org',
   '@type': 'BlogPosting',
@@ -54,6 +55,7 @@ const jsonLd = {
   jsonLd={jsonLd}
   publishedTime={toDateInputValue(entry.data.date)}
   articleAuthor={authorName}
+  markdownUrl={markdownUrl}
 >
   <Header homeHref={SITE.homeHref} />
   <main id="main" class="article-page">
