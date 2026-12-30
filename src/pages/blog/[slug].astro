@@ -109,6 +109,28 @@ const jsonLd = {
     padding: 64px 0 88px;
   }
 
+  .article {
+    width: min(calc(100% - 2 * var(--gutter)), var(--container));
+    margin-inline: auto;
+  }
+
+  .prose :global(figure.wide-figure) {
+    position: relative;
+    left: 50%;
+    transform: translateX(-50%);
+    width: min(1080px, calc(100vw - 2 * var(--gutter)));
+    max-width: none;
+  }
+
+  .prose :global(figure.wide-figure a) {
+    display: block;
+    text-decoration: none;
+  }
+
+  .prose :global(figure.wide-figure img) {
+    width: 100%;
+  }
+
   .article__header {
     max-width: 840px;
     margin: 0 auto 40px;
