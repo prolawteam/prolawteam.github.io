@@ -7,11 +7,15 @@
   "scripts": {
     "dev": "astro dev",
     "start": "astro dev",
-    "build": "astro build",
+    "build": "astro build && node scripts/build-fonts.mjs && node scripts/verify-typography.mjs",
+    "verify": "node scripts/verify-typography.mjs",
     "preview": "astro preview"
   },
   "dependencies": {
     "astro": "^7.5.3",
     "sharp": "^0.35.6"
+  },
+  "devDependencies": {
+    "subset-font": "2.6.0"
   }
 }

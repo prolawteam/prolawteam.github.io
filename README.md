@@ -30,7 +30,9 @@ pnpm build
 
 Astro 将生产文件生成到 `docs/`。仓库的 GitHub Pages 发布源为 `main` 分支的 `/docs` 目录，自定义域名是 `prolaw.top`。
 
-发布流程：修改源文件 → 本地执行 `pnpm build` → 提交 `src/`、`public/` 与生成的 `docs/` → 推送 `main`。
+发布流程：修改源文件 →（首次或依赖变化时）`pnpm install` → 本地执行 `pnpm build`（自动生成字体子集并运行排版门禁校验）→ 提交 `src/`、`scripts/`、`public/`、`package.json`、`pnpm-lock.yaml` 与生成的 `docs/` → 推送 `main`。
+
+**排版与内容强制规范**：字体分工、字重、颜色对比度、粗体标点写法、提示框写法与 SIL OFL 字体许可要求见 [TYPOGRAPHY.md](./TYPOGRAPHY.md)。`pnpm build` 会在出现未解析的 `**`、内联样式或硬编码字体时自动失败。
 
 ## 内容结构
 

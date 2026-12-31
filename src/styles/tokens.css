@@ -1,3 +1,28 @@
+/* Self-hosted typography assets (built into docs/fonts by scripts/build-fonts.mjs, SIL OFL 1.1). */
+@font-face {
+  font-family: "ProLaw Serif";
+  src: url("/fonts/prolaw-serif-500.woff2") format("woff2");
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "ProLaw Serif";
+  src: url("/fonts/prolaw-serif-600.woff2") format("woff2");
+  font-weight: 600;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "ProLaw Serif En";
+  src: url("/fonts/prolaw-serif-en.woff2") format("woff2");
+  font-weight: 300 700;
+  font-style: normal;
+  font-display: swap;
+}
+
 :root {
   --ease-standard: cubic-bezier(.2, .6, .2, 1);
   --duration-fast: 180ms;
@@ -91,16 +116,16 @@
 
 .theme-c {
   color-scheme: light;
-  --font-display: "Songti SC", "STSong", "Noto Serif CJK SC", "Source Han Serif SC", "SimSun", Georgia, serif;
+  --font-display: "ProLaw Serif", "Songti SC", "STSong", serif;
   --font-body: "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Noto Sans CJK SC", system-ui, sans-serif;
-  --font-numeric: "Baskerville", "Times New Roman", Georgia, serif;
+  --font-numeric: "ProLaw Serif En", "Times New Roman", serif;
 
   --bg: #F5F0E6;
   --bg-alt: #ECE3D3;
   --surface: #FFFCF5;
   --ink: #20302C;
   --ink-muted: #6B6A61;
-  --accent: #98713B;
+  --accent: #8C652F;
   --accent-hover: #745127;
   --accent-soft: #EEE3D0;
   --border: #D9CBB4;
